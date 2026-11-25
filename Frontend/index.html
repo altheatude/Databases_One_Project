@@ -8,9 +8,14 @@
 <body>
     <div id="app">
         <button @click="addCount()">{{ count }}</button>
-        <button @click="loadStudents()">Load Students</button>
+        <button @click="loadStudents(searchQuery)">Load Students</button>
+        <input
+                type="text"
+                v-model="searchQuery"
+                placeholder="Enter student ID..."
+        />
         <div>
-            {{ students.at(1) }}
+            {{ students }}
         </div>
     </div>
     <script src="script.js"></script>

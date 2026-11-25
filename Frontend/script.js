@@ -4,7 +4,8 @@ const app = createApp({
     data() {
         return {
             count: 0,
-            students: []
+            students: [],
+            searchQuery: ""
         }
     },
     methods: {
