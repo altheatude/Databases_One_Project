@@ -9,9 +9,9 @@ app.use(express.json());
 
 const db = mysql.createConnection({
     host: "localhost",
-    user: "althea",
-    password: "mysql",
-    database: "trialdb",
+    user: "johndatabase",
+    password: "sql",
+    database: "Canadian_vehicle_registry",
 });
 
 app.get("/", (req, res) => {
@@ -31,10 +31,10 @@ app.get("/", (req, res) => {
 );*/
 
 // Fetch all students, or one student if ?id= is passed
-app.get("/api/students", (req, res) => {
-    const { id } = req.query;
-    if (id) {
-        db.query("SELECT * FROM students WHERE id = ?", [id], (err, results) => {
+app.get("/api/vehicles", (req, res) => {
+    const { vin } = req.query;
+    if (vin) {
+        db.query("SELECT * FROM Vehicles WHERE VIN = ?", [vin], (err, results) => {
             if (err) {
                 console.error(err);
                 return res.status(500).json({ error: "Database error" });
@@ -42,7 +42,7 @@ app.get("/api/students", (req, res) => {
             res.json(results);
         });
     } else {
-        db.query("SELECT * FROM students", (err, results) => {
+        db.query("SELECT * FROM Vehicles", (err, results) => {
             if (err) {
                 console.error(err);
                 return res.status(500).json({ error: "Database error" });
