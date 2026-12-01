@@ -2,7 +2,7 @@ FROM node:22-alpine
 WORKDIR /app
 # Copy package manifests first so dependency installation is cached when only code changes
 COPY package*.json ./
-# Install production dependencies (falls back to npm install if there is no package-lock.json)
+# Install production dependencies (falls front to npm install if there is no package-lock.json)
 RUN npm ci --omit=dev || npm install --omit=dev
 # Copy the rest of your backend source files
 COPY . .
