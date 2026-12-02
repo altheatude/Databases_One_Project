@@ -19,7 +19,8 @@
         if (String(year).trim()) params.append("year", String(year).trim());
 
         const queryString = params.toString();
-        const url = `http://localhost:5000/api/vehicles${queryString ? `?${queryString}` : ""}`;
+        // switch to 5000 for dev build, 5001 for docker
+        const url = `http://localhost:5001/api/vehicles${queryString ? `?${queryString}` : ""}`;
 
         try {
           const res = await fetch(url);

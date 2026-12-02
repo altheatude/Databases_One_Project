@@ -62,7 +62,6 @@ export default {
   }
   button {
     height: 40px;
-    //background-color: #262626;
     border-radius: 7px;
   }
 </style>

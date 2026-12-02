@@ -35,7 +35,7 @@ services:
       - proj_network
   frontend:
     build:
-      context: ./Frontend
+      context: ./front
       dockerfile: Dockerfile
     container_name: proj_frontend
     restart: unless-stopped
