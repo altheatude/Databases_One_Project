@@ -1,0 +1,52 @@
+services:
+  db:
+    image: mysql:8
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:-mysql}
+      MYSQL_DATABASE: ${MYSQL_DATABASE:-Canadian_vehicle_registry}
+      MYSQL_USER: ${MYSQL_USER:-johndatabase}
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD:-sql}
+    ports:
+      - "${MYSQL_PORT:-3306}:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+      - ./db/init.sql:/docker-entrypoint-initdb.d/init.sql
+    networks:
+      - proj_network
+  backend:
+    build:
+      context: ./Backend
+      dockerfile: Dockerfile
+    container_name: proj_backend
+    restart: unless-stopped
+    environment:
+      PORT: 5000
+      DB_HOST: db
+      DB_PORT: 3306
+      DB_USER: ${MYSQL_USER:-johndatabase}
+      DB_PASSWORD: ${MYSQL_PASSWORD:-sql}
+      DB_NAME: ${MYSQL_DATABASE:-Canadian_vehicle_registry}
+    ports:
+      - "5000:5000"
+    depends_on:
+      - db
+    networks:
+      - proj_network
+  frontend:
+    build:
+      context: ./Frontend
+      dockerfile: Dockerfile
+    container_name: proj_frontend
+    restart: unless-stopped
+    ports:
+      - "3000:80"
+    depends_on:
+      - backend
+    networks:
+      - proj_network
+volumes:
+  mysql_data:
+networks:
+  proj_network:
+    driver: bridge
