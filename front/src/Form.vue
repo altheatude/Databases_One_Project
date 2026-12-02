@@ -20,8 +20,9 @@ export default {
 
 <style scoped>
   form {
-    background-color: antiquewhite;
-    padding: 20px;
     display: flex;
+    padding: 20px;
+    background-color: antiquewhite;
+    border-radius: 7px;
   }
 </style>

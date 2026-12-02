@@ -1,5 +1,7 @@
 <script data>
+  import Header from './Header.vue'
   import Form from './Form.vue'
+  import Results from './Results.vue'
   export default {
     data() {
       return {
@@ -15,22 +17,18 @@
       }
     },
     components: {
-      Form
+      Form,
+      Header,
+      Results
     }
   }
 </script>
 
 <template>
+  <Header></Header>
   <Form :search="loadVehicles"></Form>
-  <p id="results" v-for="vehicle in vehicles">
-    <text>{{ vehicle.VIN }}</text>
-    <text>{{ vehicle.Make }}</text>
-    <text>{{ vehicle.Model }}</text>
-    <text>{{ vehicle.Color }}</text>
-  </p>
+  <Results :vehicles="vehicles"></Results>
+
 </template>
 <style scoped>
-  #results {
-    display: grid;
-  }
 </style>
