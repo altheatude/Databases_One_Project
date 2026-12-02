@@ -9,12 +9,13 @@
       }
     },
     methods: {
-      async loadVehicles(vin = "", make = "", model = "", year = "") {
+      async loadVehicles(vin = "", make = "", model = "", color = "", year = "") {
         const params = new URLSearchParams();
 
         if (vin.trim()) params.append("vin", vin.trim());
         if (make.trim()) params.append("make", make.trim());
         if (model.trim()) params.append("model", model.trim());
+        if (color.trim()) params.append("color", color.trim());
         if (String(year).trim()) params.append("year", String(year).trim());
 
         const queryString = params.toString();

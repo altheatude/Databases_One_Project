@@ -8,10 +8,11 @@ app.use(cors());
 app.use(express.json());
 
 const db = mysql.createConnection({
-    host: "localhost",
-    user: "johndatabase",
-    password: "sql",
-    database: "Canadian_vehicle_registry",
+    host: process.env.DB_HOST || "localhost",
+    port: process.env.DB_PORT || 3306,
+    user: process.env.DB_USER || "johndatabase",
+    password: process.env.DB_PASSWORD || "sql",
+    database: process.env.DB_NAME || "Canadian_vehicle_registry",
 });
 
 app.get("/", (req, res) => {
@@ -32,7 +33,7 @@ app.get("/", (req, res) => {
 
 // Fetch all students, or one student if ?id= is passed
 app.get("/api/vehicles", (req, res) => {
-    const { vin, make, model, year } = req.query;
+    const { vin, make, model, color, year } = req.query;
 
     let sql = "SELECT * FROM Vehicles";
     const conditions = [];
@@ -51,6 +52,11 @@ app.get("/api/vehicles", (req, res) => {
     if (model) {
         conditions.push("Model = ?");
         params.push(model.trim());
+    }
+
+    if (color) {
+        conditions.push("Color = ?");
+        params.push(color.trim());
     }
 
     if (year) {

@@ -8,14 +8,16 @@ export default {
     return {
       vin: "",
       make: "",
-      model: ""
+      model: "",
+      color: "",
+      year: Number
     }
   }
 }
 </script>
 
 <template>
-  <form @submit.prevent="search(vin, make, model)">
+  <form @submit.prevent="search(vin, make, model, color, year)">
     <input
       type="text"
       v-model="vin"
@@ -30,6 +32,16 @@ export default {
       type="text"
       v-model="model"
       placeholder="  🔎︎ Enter Vehicle Model..."
+    />
+    <input
+      type="text"
+      v-model="color"
+      placeholder="  🔎︎ Enter Vehicle Color..."
+    />
+    <input
+      type="number"
+      v-model="year"
+      placeholder="  🔎︎ Enter Vehicle Year..."
     />
     <button>Load Vehicles</button>
   </form>
