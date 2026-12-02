@@ -2,7 +2,12 @@
 export default {
   name: "Form",
   props: {
-    search: Function
+    search: Function,
+  },
+  data() {
+    return {
+      searchQuery: "",
+    }
   }
 }
 </script>
@@ -14,7 +19,7 @@ export default {
       v-model="searchQuery"
       placeholder="Enter Vehicle VIN..."
     />
-    <button ">Load Vehicles</button>
+    <button>Load Vehicles</button>
   </form>
 </template>
 
@@ -23,6 +28,16 @@ export default {
     display: flex;
     padding: 20px;
     background-color: antiquewhite;
+    border-radius: 7px;
+  }
+  input {
+    height: 40px;
+    background-color: #262626;
+    border-radius: 7px;
+  }
+  button {
+    height: 40px;
+    //background-color: #262626;
     border-radius: 7px;
   }
 </style>

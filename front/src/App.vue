@@ -32,3 +32,9 @@
 </template>
 <style scoped>
 </style>
+
+<style>
+  body {
+    background-color: #0d0d0d;
+  }
+</style>
