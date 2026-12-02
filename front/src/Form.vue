@@ -10,7 +10,7 @@ export default {
       make: "",
       model: "",
       color: "",
-      year: Number
+      year: ""
     }
   }
 }

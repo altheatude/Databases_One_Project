@@ -19,6 +19,7 @@
         if (String(year).trim()) params.append("year", String(year).trim());
 
         const queryString = params.toString();
+
         // switch to 5000 for dev build, 5001 for docker
         const url = `http://localhost:5001/api/vehicles${queryString ? `?${queryString}` : ""}`;
 
