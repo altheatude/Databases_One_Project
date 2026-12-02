@@ -6,18 +6,30 @@ export default {
   },
   data() {
     return {
-      searchQuery: "",
+      vin: "",
+      make: "",
+      model: ""
     }
   }
 }
 </script>
 
 <template>
-  <form @submit.prevent="search(searchQuery)">
+  <form @submit.prevent="search(vin, make, model)">
     <input
       type="text"
-      v-model="searchQuery"
-      placeholder="Enter Vehicle VIN..."
+      v-model="vin"
+      placeholder="  🔎︎ Enter Vehicle VIN..."
+    />
+    <input
+      type="text"
+      v-model="make"
+      placeholder="  🔎︎ Enter Vehicle Make..."
+    />
+    <input
+      type="text"
+      v-model="model"
+      placeholder="  🔎︎ Enter Vehicle Model..."
     />
     <button>Load Vehicles</button>
   </form>
@@ -32,6 +44,7 @@ export default {
   }
   input {
     height: 40px;
+    color: white;
     background-color: #262626;
     border-radius: 7px;
   }

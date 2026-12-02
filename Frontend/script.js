@@ -5,7 +5,7 @@ const app = createApp({
         return {
             count: 0,
             vehicles: [],
-            searchQuery: ""
+            vin: ""
         }
     },
     methods: {
