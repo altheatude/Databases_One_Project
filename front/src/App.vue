@@ -1,12 +1,14 @@
-<script data>
+<script>
   import Header from './Header.vue'
   import Form from './Form.vue'
   import Footer from './Footer.vue'
   import Results from './Results.vue'
+  import XmlUpload from "@/XmlUpload.vue";
   export default {
     data() {
       return {
-        vehicles: []
+        vehicles: [],
+        currentView: "vehicle"
       }
     },
     methods: {
@@ -41,15 +43,19 @@
       Form,
       Header,
       Footer,
-      Results
+      Results,
+      XmlUpload
     }
   }
 </script>
 
 <template>
-  <Header></Header>
-  <Form :search="loadVehicles"></Form>
-  <Results :vehicles="vehicles"></Results>
+  <Header @updateSelected="currentView = $event"></Header>
+  <div v-if="currentView === 'vehicle'">
+    <Form :search="loadVehicles"></Form>
+    <Results :vehicles="vehicles"></Results>
+  </div>
+  <XmlUpload v-if="currentView === 'dropbox'"></XmlUpload>
   <Footer></Footer>
 </template>
 <style scoped>
