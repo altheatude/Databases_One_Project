@@ -59,4 +59,8 @@
     background-color: #0d0d0d;
     padding-bottom: 20px;
   }
+
+  .mono {
+    font-family: Courier New, Courier, monospace;
+  }
 </style>
