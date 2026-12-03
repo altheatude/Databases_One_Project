@@ -23,7 +23,7 @@
         const queryString = params.toString();
 
         // switch to 5000 for dev build, 5001 for docker
-        const url = `http://localhost:5000/api/vehicles${queryString ? `?${queryString}` : ""}`;
+        const url = `http://localhost:5001/api/vehicles${queryString ? `?${queryString}` : ""}`;
 
         try {
           const res = await fetch(url);
