@@ -21,7 +21,7 @@ export default {
       const text = await file.text();
       const parsed = parser.parse(text);
       console.log(parsed);
-      this.infos = parsed.catalog.book;
+      this.infos = parsed.Vehicles.Vehicle;
       console.log(typeof this.infos);
     }
   }
@@ -35,7 +35,9 @@ export default {
     <input type="submit">
   </form>
   <p v-for="info in infos">
-    {{ info.title }}
+    <text>{{ info.VIN }}</text>
+    <text>{{ info.Make }}</text>
+    <text>{{ info.Model }}</text>
   </p>
 </template>
 
