@@ -10,7 +10,7 @@
       }
     },
     methods: {
-      async loadVehicles(vin = "", make = "", model = "", color = "", year = "") {
+      async loadVehicles(vin = "", make = "", model = "", color = "", year = "", status = "") {
         const params = new URLSearchParams();
 
         if (vin.trim()) params.append("vin", vin.trim());
@@ -18,11 +18,12 @@
         if (model.trim()) params.append("model", model.trim());
         if (color.trim()) params.append("color", color.trim());
         if (String(year).trim()) params.append("year", String(year).trim());
+        if (status.trim()) params.append("status", status.trim());
 
         const queryString = params.toString();
 
         // switch to 5000 for dev build, 5001 for docker
-        const url = `http://localhost:5001/api/vehicles${queryString ? `?${queryString}` : ""}`;
+        const url = `http://localhost:5000/api/vehicles${queryString ? `?${queryString}` : ""}`;
 
         try {
           const res = await fetch(url);
@@ -64,7 +65,7 @@ b, i,
 dl, dt, dd, ol, ul, li,
 fieldset, form, label, legend,
 table, caption, tbody, tfoot, thead, tr, th, td,
-article, aside, canvas, details, figcaption, figure, 
+article, aside, canvas, details, figcaption, figure,
 footer, header, hgroup, menu, nav, section, summary,
 time, mark, audio, video {
     margin:0;
@@ -81,7 +82,7 @@ body {
 }
 
 article,aside,details,figcaption,figure,
-footer,header,hgroup,menu,nav,section { 
+footer,header,hgroup,menu,nav,section {
 	display:block;
 }
 
@@ -117,7 +118,7 @@ ins {
 /* change colours to suit your needs */
 mark {
     background-color:#ff9;
-    color:#000; 
+    color:#000;
     font-style:italic;
     font-weight:bold;
 }
@@ -140,7 +141,7 @@ table {
 hr {
     display:block;
     height:1px;
-    border:0;   
+    border:0;
     border-top:1px solid #cccccc;
     margin:1em 0;
     padding:0;

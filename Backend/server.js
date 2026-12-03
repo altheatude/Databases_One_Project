@@ -33,7 +33,7 @@ app.get("/", (req, res) => {
 
 // Fetch all students, or one student if ?id= is passed
 app.get("/api/vehicles", (req, res) => {
-    const { vin, make, model, color, year } = req.query;
+    const { vin, make, model, color, year, status } = req.query;
 
     let sql = "SELECT * FROM Vehicles";
     const conditions = [];
@@ -66,6 +66,10 @@ app.get("/api/vehicles", (req, res) => {
         }
         conditions.push("Year = ?");
         params.push(parsedYear);
+    }
+    if (status) {
+        conditions.push("Status = ?");
+        params.push(status.trim());
     }
 
     if (conditions.length > 0) {

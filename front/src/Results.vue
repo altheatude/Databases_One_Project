@@ -17,6 +17,7 @@ export default {
     <text>{{ vehicle.Model }}</text>
     <text>{{ vehicle.Color }}</text>
     <text>{{ vehicle.Year }}</text>
+    <text>{{ vehicle.Status }}</text>
   </p>
 </template>
 
