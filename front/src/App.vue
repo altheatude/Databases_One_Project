@@ -1,6 +1,7 @@
 <script data>
   import Header from './Header.vue'
   import Form from './Form.vue'
+  import Footer from './Footer.vue'
   import Results from './Results.vue'
   export default {
     data() {
@@ -38,6 +39,7 @@
     components: {
       Form,
       Header,
+      Footer,
       Results
     }
   }
@@ -47,7 +49,7 @@
   <Header></Header>
   <Form :search="loadVehicles"></Form>
   <Results :vehicles="vehicles"></Results>
-
+  <Footer></Footer>
 </template>
 <style scoped>
 </style>
@@ -55,5 +57,10 @@
 <style>
   body {
     background-color: #0d0d0d;
+    padding-bottom: 20px;
+  }
+
+  .mono {
+    font-family: Courier New, Courier, monospace;
   }
 </style>

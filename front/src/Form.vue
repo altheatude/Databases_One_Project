@@ -18,50 +18,107 @@ export default {
 
 <template>
   <form @submit.prevent="search(vin, make, model, color, year)">
-    <input
+    <div class="card">
+      <h2><span class="mono">VIN</span></h2>
+      <input
       type="text"
       v-model="vin"
       placeholder="  🔎︎ Enter Vehicle VIN..."
-    />
-    <input
+      />
+    </div>
+
+    <div class="card">
+      <h2><span class="mono">Make</span></h2>
+      <input
       type="text"
       v-model="make"
       placeholder="  🔎︎ Enter Vehicle Make..."
-    />
-    <input
+      />
+    </div>
+    
+    <div class="card">
+      <h2><span class="mono">Model</span></h2>
+      <input
       type="text"
       v-model="model"
       placeholder="  🔎︎ Enter Vehicle Model..."
-    />
-    <input
+      />
+    </div>
+    
+    <div class="card">
+      <h2><span class="mono">Color</span></h2>
+      <input
       type="text"
       v-model="color"
       placeholder="  🔎︎ Enter Vehicle Color..."
-    />
-    <input
-      type="number"
+      />
+    </div>
+    
+    <div class="card">
+      <h2><span class="mono">Year</span></h2>
+      <input
+      type="text"
       v-model="year"
       placeholder="  🔎︎ Enter Vehicle Year..."
-    />
-    <button>Load Vehicles</button>
+      />
+    </div>
+    <div class="button-container">
+      <button><span class="mono">Load Vehicles</span></button>
+      <button><span class="mono">Sort</span></button>
+    </div>
   </form>
 </template>
 
 <style scoped>
   form {
     display: flex;
-    padding: 20px;
-    background-color: antiquewhite;
-    border-radius: 7px;
+    justify-content: center;
+    width: 100%;
+    display: grid;
+    grid-gap: 0.5rem;
   }
+
   input {
     height: 40px;
-    color: white;
-    background-color: #262626;
-    border-radius: 7px;
+    background-color: antiquewhite;
+    width: 200px;
+    margin-top: 5px;
+    border-style: none;
+    border-bottom-style: solid;
+    border-color: black;
   }
+
+  input:focus-visible {
+    outline: none;
+  }
+
   button {
     height: 40px;
+    width: 100%;
     border-radius: 7px;
+    font-size: 20px;
+  }
+
+  h2 {
+    margin: 0;
+  }
+
+  p {
+    margin: 0;
+  }
+
+  .card {
+    padding: 10px;
+    width: 40rem;
+    height: 80px;
+    border-radius: 7px;
+    background-color: antiquewhite;
+    display: grid;
+  }
+
+  .button-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
   }
 </style>
