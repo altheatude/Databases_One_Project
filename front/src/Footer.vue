@@ -6,7 +6,7 @@ export default {
 
 <template>
   <footer>
-    <p>A project by: Aqueous, Misha, and Malcolm</p>
+    <p><span class="mono">A project by: Aqueous, Misha, and Malcolm</span></p>
 
     <div id="logo-container">
         <img class="logos" src="../public/nodejs.png" alt="node.js logo">
@@ -43,5 +43,7 @@ export default {
         text-align: left;
         font-size: 12px;
         margin-top: auto;
+        margin-bottom: auto;
+        margin-left: 10px;
     }
 </style>

@@ -101,6 +101,7 @@ export default {
 
   h2 {
     margin: 0;
+    font-size: 20px;
   }
 
   p {
