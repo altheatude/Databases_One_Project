@@ -1,6 +1,7 @@
 <script>
   import Header from './Header.vue'
   import Form from './Form.vue'
+  import OwnerForm from './OwnerForm.vue'
   import Footer from './Footer.vue'
   import Results from './Results.vue'
   import XmlUpload from "@/XmlUpload.vue";
@@ -8,6 +9,7 @@
     data() {
       return {
         vehicles: [],
+        owners: [],
         currentView: "vehicle"
       }
     },
@@ -37,10 +39,35 @@
         } catch (err) {
           console.error("Failed to load vehicles:", err);
         }
+      },
+      async loadOwners(name = "", address = "", number = "", license = "") {
+        const params = new URLSearchParams();
+
+        if (name.trim()) params.append("name", name.trim());
+        if (address.trim()) params.append("address", address.trim());
+        if (number.trim()) params.append("phone", number.trim());
+        if (license.trim()) params.append("license", license.trim());
+
+        const queryString = params.toString();
+
+        // switch to 5000 for dev build, 5001 for docker
+        const url = `http://localhost:5001/api/owners${queryString ? `?${queryString}` : ""}`;
+
+        try {
+          const res = await fetch(url);
+          if (!res.ok) {
+            throw new Error(`Request failed with status ${res.status}`);
+          }
+          this.owners = await res.json();
+          console.log(this.owners);
+        } catch (err) {
+          console.error("Failed to load owners:", err);
+        }
       }
     },
     components: {
       Form,
+      OwnerForm,
       Header,
       Footer,
       Results,
@@ -51,13 +78,20 @@
 
 <template>
   <Header @updateSelected="currentView = $event"></Header>
-  <div v-if="currentView === 'vehicle'">
-    <Form :search="loadVehicles"></Form>
-    <Results :vehicles="vehicles"></Results>
-  </div>
-  <XmlUpload v-if="currentView === 'dropbox'"></XmlUpload>
+  <main>
+    <div v-if="currentView === 'vehicle'">
+      <Form :search="loadVehicles"></Form>
+      <Results :vehicles="vehicles"></Results>
+    </div>
+    <div v-if="currentView === 'owner'">
+      <OwnerForm :search="loadOwners"></OwnerForm>
+    </div>
+    <XmlUpload v-if="currentView === 'dropbox'"></XmlUpload>
+  </main>
+
   <Footer></Footer>
 </template>
+
 <style scoped>
 </style>
 
@@ -156,13 +190,29 @@ hr {
 input, select {
     vertical-align:middle;
 }
+/*END OF RESET CSS*/
 
-  body {
+body {
     background-color: #0d0d0d;
-    padding-bottom: 20px;
-  }
+    margin: 0;
+}
 
-  .mono {
+#app {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+main {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    padding-bottom: 40px;
+    box-sizing: border-box;
+}
+
+.mono {
     font-family: Courier New, Courier, monospace;
-  }
+}
 </style>

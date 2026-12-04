@@ -15,21 +15,9 @@ const db = mysql.createConnection({
     database: process.env.DB_NAME || "Canadian_vehicle_registry",
 });
 
-app.get("/", (req, res) => {
-    res.send("Backend working!");
-});
-
-/*db.query(
-    "SELECT * FROM students WHERE id = 1",
-    (err, results) => {
-        if (err) {
-            console.error(err);
-            return;
-        }
-
-        console.log(results);
-    }
-);*/
+// app.get("/", (req, res) => {
+//     res.send("Backend working!");
+// });
 
 // Fetch all students, or one student if ?id= is passed
 app.get("/api/vehicles", (req, res) => {
@@ -70,6 +58,46 @@ app.get("/api/vehicles", (req, res) => {
     if (status) {
         conditions.push("Status = ?");
         params.push(status.trim());
+    }
+
+    if (conditions.length > 0) {
+        sql += " WHERE " + conditions.join(" AND ");
+    }
+
+    db.query(sql, params, (err, results) => {
+        if (err) {
+            console.error(err);
+            return res.status(500).json({ error: "Database error" });
+        }
+        res.json(results);
+    });
+});
+
+app.get("/api/owners", (req, res) => {
+    const { name, address, phone, license} = req.query;
+
+    let sql = "SELECT * FROM Owners";
+    const conditions = [];
+    const params = [];
+
+    if (name) {
+        conditions.push("FullName = ?");
+        params.push(name.trim());
+    }
+
+    if (address) {
+        conditions.push("Address = ?");
+        params.push(address.trim());
+    }
+
+    if (phone) {
+        conditions.push("PhoneNumber = ?");
+        params.push(phone.trim());
+    }
+
+    if (license) {
+        conditions.push("DriversLicense = ?");
+        params.push(license.trim());
     }
 
     if (conditions.length > 0) {

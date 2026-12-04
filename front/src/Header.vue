@@ -33,7 +33,7 @@ export default {
     height: 80px;
     display: flex;
     justify-content: space-between;
-    margin-bottom: 30px;
+    
   }
 
   h1 {
