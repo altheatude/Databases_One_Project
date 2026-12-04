@@ -76,6 +76,8 @@ export default {
     width: 100%;
     display: grid;
     grid-gap: 0.5rem;
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
   }
 
   input {

@@ -1,6 +1,7 @@
 <script data>
   import Header from './Header.vue'
   import Form from './Form.vue'
+  import OwnerForm from './OwnerForm.vue'
   import Footer from './Footer.vue'
   import Results from './Results.vue'
   export default {
@@ -38,6 +39,7 @@
     },
     components: {
       Form,
+      OwnerForm,
       Header,
       Footer,
       Results
@@ -47,10 +49,14 @@
 
 <template>
   <Header></Header>
-  <Form :search="loadVehicles"></Form>
-  <Results :vehicles="vehicles"></Results>
+  <main>
+    <Form :search="loadVehicles"></Form>
+    <OwnerForm :search="loadOwners"></OwnerForm>
+    <Results :vehicles="vehicles"></Results>
+  </main>
   <Footer></Footer>
 </template>
+
 <style scoped>
 </style>
 
@@ -149,13 +155,29 @@ hr {
 input, select {
     vertical-align:middle;
 }
+/*END OF RESET CSS*/
 
-  body {
+body {
     background-color: #0d0d0d;
-    padding-bottom: 20px;
-  }
+    margin: 0;
+}
 
-  .mono {
+#app {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+main {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    padding-bottom: 40px;
+    box-sizing: border-box;
+}
+
+.mono {
     font-family: Courier New, Courier, monospace;
-  }
+}
 </style>
