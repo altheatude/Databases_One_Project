@@ -12,6 +12,7 @@
     "lint:eslint": "eslint . --fix --cache"
   },
   "dependencies": {
+    "fast-xml-parser": "^5.12.1",
     "vue": "^3.5.42"
   },
   "devDependencies": {

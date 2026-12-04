@@ -1,8 +1,11 @@
 <script>
 export default {
   name: "Header",
+  emits: ["updateSelected"],
   data() {
-    selected: "vehicle"
+    return {
+      selected: "vehicle"
+    }
   }
 }
 </script>
@@ -12,7 +15,7 @@ export default {
     <h1><span class="mono">Canadian Vehicle Registry</span></h1>
     <div class="dropdown">
       <h2><span class="mono">Change type</span></h2>
-      <select v-model="selected">
+      <select v-model="selected" @change="$emit('updateSelected', selected)">
         <option disabled value="">Please select one</option>
         <option value="vehicle">Vehicle</option>
         <option value="owner">Owner</option>
@@ -40,7 +43,7 @@ export default {
     margin-bottom: auto;
     margin-left: 2%;
   }
-  
+
   h2 {
     text-align: center;
     color: lightgray;

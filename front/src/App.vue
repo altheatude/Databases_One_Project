@@ -1,17 +1,19 @@
-<script data>
+<script>
   import Header from './Header.vue'
   import Form from './Form.vue'
   import OwnerForm from './OwnerForm.vue'
   import Footer from './Footer.vue'
   import Results from './Results.vue'
+  import XmlUpload from "@/XmlUpload.vue";
   export default {
     data() {
       return {
-        vehicles: []
+        vehicles: [],
+        currentView: "vehicle"
       }
     },
     methods: {
-      async loadVehicles(vin = "", make = "", model = "", color = "", year = "") {
+      async loadVehicles(vin = "", make = "", model = "", color = "", year = "", status = "") {
         const params = new URLSearchParams();
 
         if (vin.trim()) params.append("vin", vin.trim());
@@ -19,6 +21,7 @@
         if (model.trim()) params.append("model", model.trim());
         if (color.trim()) params.append("color", color.trim());
         if (String(year).trim()) params.append("year", String(year).trim());
+        if (status.trim()) params.append("status", status.trim());
 
         const queryString = params.toString();
 
@@ -42,18 +45,22 @@
       OwnerForm,
       Header,
       Footer,
-      Results
+      Results,
+      XmlUpload
     }
   }
 </script>
 
 <template>
-  <Header></Header>
+  <Header @updateSelected="currentView = $event"></Header>
   <main>
-    <Form :search="loadVehicles"></Form>
+    <div v-if="currentView === 'vehicle'">
+      <Form :search="loadVehicles"></Form>
+      <Results :vehicles="vehicles"></Results>
+    </div>
     <OwnerForm :search="loadOwners"></OwnerForm>
-    <Results :vehicles="vehicles"></Results>
   </main>
+  <XmlUpload v-if="currentView === 'dropbox'"></XmlUpload>
   <Footer></Footer>
 </template>
 
@@ -70,7 +77,7 @@ b, i,
 dl, dt, dd, ol, ul, li,
 fieldset, form, label, legend,
 table, caption, tbody, tfoot, thead, tr, th, td,
-article, aside, canvas, details, figcaption, figure, 
+article, aside, canvas, details, figcaption, figure,
 footer, header, hgroup, menu, nav, section, summary,
 time, mark, audio, video {
     margin:0;
@@ -87,7 +94,7 @@ body {
 }
 
 article,aside,details,figcaption,figure,
-footer,header,hgroup,menu,nav,section { 
+footer,header,hgroup,menu,nav,section {
 	display:block;
 }
 
@@ -123,7 +130,7 @@ ins {
 /* change colours to suit your needs */
 mark {
     background-color:#ff9;
-    color:#000; 
+    color:#000;
     font-style:italic;
     font-weight:bold;
 }
@@ -146,7 +153,7 @@ table {
 hr {
     display:block;
     height:1px;
-    border:0;   
+    border:0;
     border-top:1px solid #cccccc;
     margin:1em 0;
     padding:0;

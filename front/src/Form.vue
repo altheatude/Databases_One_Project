@@ -10,14 +10,15 @@ export default {
       make: "",
       model: "",
       color: "",
-      year: ""
+      year: "",
+      status: ""
     }
   }
 }
 </script>
 
 <template>
-  <form @submit.prevent="search(vin, make, model, color, year)">
+  <form @submit.prevent="search(vin, make, model, color, year, status)">
     <div class="card">
       <h2><span class="mono">VIN</span></h2>
       <input
@@ -35,7 +36,7 @@ export default {
       placeholder="  🔎︎ Enter Vehicle Make..."
       />
     </div>
-    
+
     <div class="card">
       <h2><span class="mono">Model</span></h2>
       <input
@@ -44,7 +45,7 @@ export default {
       placeholder="  🔎︎ Enter Vehicle Model..."
       />
     </div>
-    
+
     <div class="card">
       <h2><span class="mono">Color</span></h2>
       <input
@@ -53,13 +54,21 @@ export default {
       placeholder="  🔎︎ Enter Vehicle Color..."
       />
     </div>
-    
+
     <div class="card">
       <h2><span class="mono">Year</span></h2>
       <input
       type="text"
       v-model="year"
       placeholder="  🔎︎ Enter Vehicle Year..."
+      />
+    </div>
+    <div class="card">
+      <h2><span class="mono">Status</span></h2>
+      <input
+        type="text"
+        v-model="status"
+        placeholder="  🔎︎ Enter Vehicle Status..."
       />
     </div>
     <div class="button-container">
