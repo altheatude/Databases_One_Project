@@ -9,6 +9,7 @@
     data() {
       return {
         vehicles: [],
+        owners: [],
         currentView: "vehicle"
       }
     },
@@ -37,6 +38,30 @@
           console.log(this.vehicles);
         } catch (err) {
           console.error("Failed to load vehicles:", err);
+        }
+      },
+      async loadOwners(name = "", address = "", number = "", license = "") {
+        const params = new URLSearchParams();
+
+        if (name.trim()) params.append("name", name.trim());
+        if (address.trim()) params.append("address", address.trim());
+        if (number.trim()) params.append("phone", number.trim());
+        if (license.trim()) params.append("license", license.trim());
+
+        const queryString = params.toString();
+
+        // switch to 5000 for dev build, 5001 for docker
+        const url = `http://localhost:5001/api/owners${queryString ? `?${queryString}` : ""}`;
+
+        try {
+          const res = await fetch(url);
+          if (!res.ok) {
+            throw new Error(`Request failed with status ${res.status}`);
+          }
+          this.owners = await res.json();
+          console.log(this.owners);
+        } catch (err) {
+          console.error("Failed to load owners:", err);
         }
       }
     },
