@@ -96,7 +96,7 @@ app.get("/api/owners", (req, res) => {
     }
 
     if (license) {
-        conditions.push("DriversLicense = ?");
+        conditions.push("DriverLicense = ?");
         params.push(license.trim());
     }
 
