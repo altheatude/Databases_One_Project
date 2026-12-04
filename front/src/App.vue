@@ -58,9 +58,12 @@
       <Form :search="loadVehicles"></Form>
       <Results :vehicles="vehicles"></Results>
     </div>
-    <OwnerForm :search="loadOwners"></OwnerForm>
+    <div v-if="currentView === 'owner'">
+      <OwnerForm :search="loadOwners"></OwnerForm>
+    </div>
+    <XmlUpload v-if="currentView === 'dropbox'"></XmlUpload>
   </main>
-  <XmlUpload v-if="currentView === 'dropbox'"></XmlUpload>
+
   <Footer></Footer>
 </template>
 
