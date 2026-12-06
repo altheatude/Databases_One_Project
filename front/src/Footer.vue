@@ -9,10 +9,10 @@ export default {
     <p><span class="mono">A project by: Aqueous, Misha, and Malcolm</span></p>
 
     <div id="logo-container">
-        <img class="logos" src="../public/nodejs.png" alt="node.js logo">
-        <img class="logos" src="../public/vue.png" alt="vue.js logo">
-        <img class="logos" src="../public/docker.png" alt="docker logo">
-        <img class="logos" src="../public/mysql.png" alt="mysql logo">
+        <img class="logos" src="/nodejs.png" alt="node.js logo">
+        <img class="logos" src="/vue.png" alt="vue.js logo">
+        <img class="logos" src="/docker.png" alt="docker logo">
+        <img class="logos" src="/mysql.png" alt="mysql logo">
     </div>
   </footer>
 </template>

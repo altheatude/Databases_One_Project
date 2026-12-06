@@ -23,26 +23,30 @@ export default {
 -->
   <h1>{{ vehicles.length }} Matching Results</h1>
   <table class="results">
-    <tr>
-      <th>VIN</th>
-      <th>Make</th>
-      <th>Model</th>
-      <th>Color</th>
-      <th>Year</th>
-      <th>Region Code</th>
-      <th>Status</th>
-      <th>Date Report</th>
-    </tr>
-    <tr v-for="(vehicle, index) in vehicles" :key="index">
-      <td>{{ vehicle.VIN }}</td>
-      <td>{{ vehicle.Make }}</td>
-      <td>{{ vehicle.Model }}</td>
-      <td>{{ vehicle.Color }}</td>
-      <td>{{ vehicle.Year }}</td>
-      <td>{{ vehicle.RegionCode }}</td>
-      <td :class="vehicle.Status.toLowerCase()">{{ vehicle.Status }}</td>
-      <td>{{ vehicle.DateReported ? vehicle.DateReported.slice(0, 10) : "" }}</td>
-    </tr>
+    <thead>
+      <tr>
+        <th>VIN</th>
+        <th>Make</th>
+        <th>Model</th>
+        <th>Color</th>
+        <th>Year</th>
+        <th>Region Code</th>
+        <th>Status</th>
+        <th>Date Report</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr v-for="(vehicle, index) in vehicles" :key="index">
+        <td>{{ vehicle.VIN }}</td>
+        <td>{{ vehicle.Make }}</td>
+        <td>{{ vehicle.Model }}</td>
+        <td>{{ vehicle.Color }}</td>
+        <td>{{ vehicle.Year }}</td>
+        <td>{{ vehicle.RegionCode }}</td>
+        <td :class="vehicle.Status.toLowerCase()">{{ vehicle.Status }}</td>
+        <td>{{ vehicle.DateReported ? vehicle.DateReported.slice(0, 10) : "" }}</td>
+      </tr>
+    </tbody>
   </table>
 </template>
 
