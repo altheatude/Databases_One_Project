@@ -21,7 +21,7 @@ const db = mysql.createConnection({
 
 // Fetch all students, or one student if ?id= is passed
 app.get("/api/vehicles", (req, res) => {
-    const { vin, make, model, color, year, status } = req.query;
+    const { vin, make, model, color, year, region, status} = req.query;
 
     let sql = `
         SELECT 
@@ -54,7 +54,6 @@ app.get("/api/vehicles", (req, res) => {
         conditions.push("v.Color = ?");
         params.push(color.trim());
     }
-
     if (year) {
         const parsedYear = Number(year);
         if (!Number.isInteger(parsedYear)) {
@@ -63,10 +62,18 @@ app.get("/api/vehicles", (req, res) => {
         conditions.push("v.Year = ?");
         params.push(parsedYear);
     }
+    if (region) {
+        conditions.push("p.RegionCode = ?");
+        params.push(region.trim());
+    }
     if (status) {
         conditions.push("v.Status = ?");
         params.push(status.trim());
     }
+    // if (date) {
+    //     conditions.push("DATE(tr.DateReported) = ?");
+    //     params.push(status.trim());
+    // }
 
     if (conditions.length > 0) {
         sql += " WHERE " + conditions.join(" AND ");

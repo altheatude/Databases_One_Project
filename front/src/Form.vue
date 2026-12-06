@@ -11,6 +11,7 @@ export default {
       model: "",
       color: "",
       year: "",
+      region: "",
       status: ""
     }
   }
@@ -18,7 +19,7 @@ export default {
 </script>
 
 <template>
-  <form @submit.prevent="search(vin, make, model, color, year, status)">
+  <form @submit.prevent="search(vin, make, model, color, year, region, status)">
     <div class="card">
       <h2><span class="mono">VIN</span></h2>
       <input
@@ -61,6 +62,14 @@ export default {
       type="text"
       v-model="year"
       placeholder="  🔎︎ Enter Vehicle Year..."
+      />
+    </div>
+    <div class="card">
+      <h2><span class="mono">Region Code</span></h2>
+      <input
+        type="text"
+        v-model="region"
+        placeholder="  🔎︎ Enter Vehicle Region Code..."
       />
     </div>
     <div class="card">
