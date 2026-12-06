@@ -148,14 +148,12 @@ a {
     background:transparent;
 }
 
-/* change colours to suit your needs */
 ins {
     background-color:#ff9;
     color:#000;
     text-decoration:none;
 }
 
-/* change colours to suit your needs */
 mark {
     background-color:#ff9;
     color:#000;
@@ -177,7 +175,6 @@ table {
     border-spacing:0;
 }
 
-/* change border colour to suit your needs */
 hr {
     display:block;
     height:1px;
@@ -190,7 +187,8 @@ hr {
 input, select {
     vertical-align:middle;
 }
-/*END OF RESET CSS*/
+
+/************END OF RESET CSS****************/
 
 body {
     background-color: #0d0d0d;
