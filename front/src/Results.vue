@@ -11,7 +11,7 @@ export default {
 </script>
 
 <template>
-<!--
+<!-- Prototype Code
   <p class="results" v-for="(vehicle, index) in vehicles" :key="index">
     <text>{{ vehicle.VIN }}</text>
     <text>{{ vehicle.Make }}</text>
@@ -34,21 +34,64 @@ export default {
     <tr v-for="(vehicle, index) in vehicles" :key="index">
       <td>{{ vehicle.VIN }}</td>
       <td>{{ vehicle.Make }}</td>
-      <td><text>{{ vehicle.Model }}</text></td>
-      <td><text>{{ vehicle.Color }}</text></td>
-      <td><text>{{ vehicle.Year }}</text></td>
-      <td><text>{{ vehicle.Status }}</text></td>
+      <td>{{ vehicle.Model }}</td>
+      <td>{{ vehicle.Color }}</td>
+      <td>{{ vehicle.Year }}</td>
+      <td :class="vehicle.Status.toLowerCase()">{{ vehicle.Status }}</td>
     </tr>
   </table>
-
 </template>
 
 <style scoped>
-  .results {
-    display: grid;
+.results {
     padding: 20px;
+    margin: 0.5rem auto;
     border-radius: 7px;
-    color: lightgray;
-    background-color: black;
-  }
+    color: black;
+    background-color: antiquewhite;
+    border-collapse: collapse;
+    width: 80%;
+    table-layout: fixed;
+    font-family: Courier New, Courier, monospace;
+}
+
+.results th,
+.results td {
+    border: 1px solid black;
+    padding: 15px;
+    text-align: left;
+    overflow-wrap: break-word;
+}
+
+.results th {
+    font-size: 20px;
+    background-color: #97704F;
+    color: white;
+    text-align: center;
+}
+
+.results tr:nth-child(odd) {
+    background-color: antiquewhite;
+    color: #333;
+}
+
+.results tr:nth-child(even) {
+    background-color: #E8D5BE;
+    color: #333;
+}
+
+.stolen {
+    color: red;
+    font-weight: bold;
+}
+
+.recovered {
+    color: blue;
+    font-weight: bold;
+}
+
+.active {
+    color: rgb(0, 206, 0);
+    font-weight: bold;
+}
 </style>
