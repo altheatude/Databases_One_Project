@@ -23,27 +23,35 @@ const db = mysql.createConnection({
 app.get("/api/vehicles", (req, res) => {
     const { vin, make, model, color, year, status } = req.query;
 
-    let sql = "SELECT * FROM Vehicles";
+    let sql = `
+        SELECT 
+            v.*,
+            p.RegionCode,
+            tr.DateReported
+        FROM Vehicles v
+        JOIN Provinces p ON v.ProvinceID = p.ProvinceID
+        LEFT JOIN Theft_Reports tr ON v.VIN = tr.VIN
+    `;
     const conditions = [];
     const params = [];
 
     if (vin) {
-        conditions.push("VIN = ?");
+        conditions.push("v.VIN = ?");
         params.push(vin.trim());
     }
 
     if (make) {
-        conditions.push("Make = ?");
+        conditions.push("v.Make = ?");
         params.push(make.trim());
     }
 
     if (model) {
-        conditions.push("Model = ?");
+        conditions.push("v.Model = ?");
         params.push(model.trim());
     }
 
     if (color) {
-        conditions.push("Color = ?");
+        conditions.push("v.Color = ?");
         params.push(color.trim());
     }
 
@@ -52,11 +60,11 @@ app.get("/api/vehicles", (req, res) => {
         if (!Number.isInteger(parsedYear)) {
             return res.status(400).json({ error: "Invalid year parameter" });
         }
-        conditions.push("Year = ?");
+        conditions.push("v.Year = ?");
         params.push(parsedYear);
     }
     if (status) {
-        conditions.push("Status = ?");
+        conditions.push("v.Status = ?");
         params.push(status.trim());
     }
 

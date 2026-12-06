@@ -29,7 +29,9 @@ export default {
       <th>Model</th>
       <th>Color</th>
       <th>Year</th>
+      <th>Region Code</th>
       <th>Status</th>
+      <th>Date Report</th>
     </tr>
     <tr v-for="(vehicle, index) in vehicles" :key="index">
       <td>{{ vehicle.VIN }}</td>
@@ -37,7 +39,9 @@ export default {
       <td>{{ vehicle.Model }}</td>
       <td>{{ vehicle.Color }}</td>
       <td>{{ vehicle.Year }}</td>
+      <td>{{ vehicle.RegionCode }}</td>
       <td :class="vehicle.Status.toLowerCase()">{{ vehicle.Status }}</td>
+      <td>{{ vehicle.DateReported ? vehicle.DateReported.slice(0, 10) : "" }}</td>
     </tr>
   </table>
 </template>
