@@ -1,9 +1,9 @@
 <script>
   import Header from './Header.vue'
-  import Form from './Form.vue'
+  import VehicleForm from './VehicleForm.vue'
   import OwnerForm from './OwnerForm.vue'
   import Footer from './Footer.vue'
-  import Results from './Results.vue'
+  import VehicleResults from './VehicleResults.vue'
   import XmlUpload from "@/XmlUpload.vue";
   export default {
     data() {
@@ -67,11 +67,11 @@
       }
     },
     components: {
-      Form,
+      Form: VehicleForm,
       OwnerForm,
       Header,
       Footer,
-      Results,
+      Results: VehicleResults,
       XmlUpload
     }
   }
