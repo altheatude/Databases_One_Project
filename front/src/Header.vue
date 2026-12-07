@@ -22,7 +22,7 @@ export default {
         <option value="dropbox">Dropbox</option>
       </select>
     </div>
-    <img src="../public/canadaFlag.png" alt="Canadian flag">
+    <img src="/canadaFlag.png" alt="Canadian flag">
   </header>
 </template>
 
@@ -33,7 +33,7 @@ export default {
     height: 80px;
     display: flex;
     justify-content: space-between;
-    
+
   }
 
   h1 {
