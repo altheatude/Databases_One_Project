@@ -21,28 +21,41 @@ export default {
     <text>{{ vehicle.Status }}</text>
   </p>
 -->
-
+  <h1>{{ vehicles.length }} Matching Results</h1>
   <table class="results">
-    <tr>
-      <th>VIN</th>
-      <th>Make</th>
-      <th>Model</th>
-      <th>Color</th>
-      <th>Year</th>
-      <th>Status</th>
-    </tr>
-    <tr v-for="(vehicle, index) in vehicles" :key="index">
-      <td>{{ vehicle.VIN }}</td>
-      <td>{{ vehicle.Make }}</td>
-      <td>{{ vehicle.Model }}</td>
-      <td>{{ vehicle.Color }}</td>
-      <td>{{ vehicle.Year }}</td>
-      <td :class="vehicle.Status.toLowerCase()">{{ vehicle.Status }}</td>
-    </tr>
+    <thead>
+      <tr>
+        <th>VIN</th>
+        <th>Make</th>
+        <th>Model</th>
+        <th>Color</th>
+        <th>Year</th>
+        <th>Region Code</th>
+        <th>Status</th>
+        <th>Date Report</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr v-for="(vehicle, index) in vehicles" :key="index">
+        <td>{{ vehicle.VIN }}</td>
+        <td>{{ vehicle.Make }}</td>
+        <td>{{ vehicle.Model }}</td>
+        <td>{{ vehicle.Color }}</td>
+        <td>{{ vehicle.Year }}</td>
+        <td>{{ vehicle.RegionCode }}</td>
+        <td :class="vehicle.Status.toLowerCase()">{{ vehicle.Status }}</td>
+        <td>{{ vehicle.DateReported ? vehicle.DateReported.slice(0, 10) : "" }}</td>
+      </tr>
+    </tbody>
   </table>
 </template>
 
 <style scoped>
+  h1 {
+    color: white;
+    position: relative;
+    text-align: center;
+  }
 .results {
     padding: 20px;
     margin: 0.5rem auto;

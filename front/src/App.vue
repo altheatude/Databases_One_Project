@@ -1,9 +1,9 @@
 <script>
   import Header from './Header.vue'
-  import Form from './Form.vue'
+  import VehicleForm from './VehicleForm.vue'
   import OwnerForm from './OwnerForm.vue'
   import Footer from './Footer.vue'
-  import Results from './Results.vue'
+  import VehicleResults from './VehicleResults.vue'
   import XmlUpload from "@/XmlUpload.vue";
   export default {
     data() {
@@ -14,7 +14,7 @@
       }
     },
     methods: {
-      async loadVehicles(vin = "", make = "", model = "", color = "", year = "", status = "") {
+      async loadVehicles(vin = "", make = "", model = "", color = "", year = "", region = "", status = "") {
         const params = new URLSearchParams();
 
         if (vin.trim()) params.append("vin", vin.trim());
@@ -22,6 +22,7 @@
         if (model.trim()) params.append("model", model.trim());
         if (color.trim()) params.append("color", color.trim());
         if (String(year).trim()) params.append("year", String(year).trim());
+        if (region.trim()) params.append("region", region.trim());
         if (status.trim()) params.append("status", status.trim());
 
         const queryString = params.toString();
@@ -66,11 +67,11 @@
       }
     },
     components: {
-      Form,
+      Form: VehicleForm,
       OwnerForm,
       Header,
       Footer,
-      Results,
+      Results: VehicleResults,
       XmlUpload
     }
   }
