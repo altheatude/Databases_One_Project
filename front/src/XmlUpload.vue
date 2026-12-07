@@ -4,7 +4,7 @@ export default {
   name: "XmlUpload",
   data() {
     return {
-      infos: {}
+      infos: []
     }
   },
   methods: {
@@ -38,7 +38,19 @@ export default {
     <text>{{ info.VIN }}</text>
     <text>{{ info.Make }}</text>
     <text>{{ info.Model }}</text>
+    <text v-if="Array.isArray(info.Registrations.Registration)">
+      <text>{{ info.Registrations.Registration.at(-1).Owner.FullName }}</text>
+    </text>
+    <text v-else>
+      <text>{{ info.Registrations.Registration.Owner.FullName }}</text>
+    </text>
+<!--    {{
+      Array.isArray(info.Registrations?.Registration)
+        ? info.Registrations.Registration.at(-1)?.Owner?.FullName
+        : info.Registrations?.Registration?.Owner?.FullName
+    }}-->
   </p>
+<!--  <p>{{ // infos[3].Registrations.Registration.at(-1).Owner.FullName }}</p>-->
 </template>
 
 <style scoped>
