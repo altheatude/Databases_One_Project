@@ -4,6 +4,7 @@
   import OwnerForm from './OwnerForm.vue'
   import Footer from './Footer.vue'
   import VehicleResults from './VehicleResults.vue'
+  import OwnerResults from './OwnerResults.vue'
   import XmlUpload from "@/XmlUpload.vue";
   export default {
     data() {
@@ -72,6 +73,7 @@
       Header,
       Footer,
       Results: VehicleResults,
+      OwnerResults,
       XmlUpload
     }
   }
@@ -86,6 +88,7 @@
     </div>
     <div v-if="currentView === 'owner'">
       <OwnerForm :search="loadOwners"></OwnerForm>
+      <OwnerResults :owners="owners"></OwnerResults>
     </div>
     <XmlUpload v-if="currentView === 'dropbox'"></XmlUpload>
   </main>
