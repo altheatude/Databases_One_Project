@@ -21,7 +21,7 @@ export default {
     <text>{{ vehicle.Status }}</text>
   </p>
 -->
-  <h1>{{ vehicles.length }} Matching Results</h1>
+  <h3><span class="mono">{{ vehicles.length }} Matching Results</span></h3>
   <table class="results">
     <thead>
       <tr>
@@ -51,11 +51,12 @@ export default {
 </template>
 
 <style scoped>
-  h1 {
+  h3 {
     color: white;
     position: relative;
     text-align: center;
   }
+  
 .results {
     padding: 20px;
     margin: 0.5rem auto;

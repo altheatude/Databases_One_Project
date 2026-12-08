@@ -30,23 +30,180 @@ export default {
 
 <template>
   <form @submit.prevent="loadXML($event)">
-    <h1>Upload XML File</h1>
-    <input type="file" name="uploadedXML" accept=".xml,application/xml,text/xml">
-    <input type="submit">
+    <div class="card">
+      <h2><span class="mono">Upload XML File</span></h2>
+      <div id="buttonContainer">
+        <input class="browse" type="file" name="uploadedXML" accept=".xml,application/xml,text/xml">
+        <input class="submit mono" type="submit">
+      </div>
+    </div>
   </form>
+  <!-- prototype code
   <p v-for="info in infos">
     <text>{{ info.VIN }}</text>
     <text>{{ info.Make }}</text>
     <text>{{ info.Model }}</text>
   </p>
+  -->
+  <h3><span class="mono">{{ infos.length }} Matching Results</span></h3>
+  <table class="results">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Address</th>
+        <th>Phone Number</th>
+        <th>Drivers License</th>
+        <th>VIN</th>
+        <th>Make</th>
+        <th>Model</th>
+        <th>Color</th>
+        <th>Year</th>
+        <th>Region Code</th>
+        <th>Status</th>
+        <th>Date Report</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr v-for="(info, index) in infos" :key="index">
+        <td>{{ info.FullName }}</td>
+        <td>{{ info.Address }}</td>
+        <td>{{ info.PhoneNumber }}</td>
+        <td>{{ info.DriverLicense }}</td>
+        <td>{{ info.VIN }}</td>
+        <td>{{ info.Make }}</td>
+        <td>{{ info.Model }}</td>
+        <td>{{ info.Year }}</td>
+        <td>{{ info.Color }}</td>
+        <td>{{ info.RegionCode }}</td>
+        <td :class="info.Status.toLowerCase()">{{ info.Status }}</td>
+        <td>{{ info.DateReported ? info.DateReported.slice(0, 10) : "" }}</td>
+      </tr>
+    </tbody>
+  </table>
 </template>
 
 <style scoped>
+  /* prototype code
   h1 {
     color: white;
   }
   p {
     color: white;
     background-color: green;
+  }
+  */
+
+/* table styles */
+h3 {
+    color: white;
+    position: relative;
+    text-align: center;
+  }
+
+.results {
+    padding: 20px;
+    margin: 0.5rem auto;
+    border-radius: 7px;
+    color: black;
+    background-color: antiquewhite;
+    border-collapse: collapse;
+    width: 80%;
+    table-layout: fixed;
+    font-family: Courier New, Courier, monospace;
+}
+
+.results th,
+.results td {
+    border: 1px solid black;
+    padding: 15px;
+    text-align: left;
+    overflow-wrap: break-word;
+}
+
+.results th {
+    font-size: 20px;
+    background-color: #97704F;
+    color: white;
+    text-align: center;
+}
+
+.results tr:nth-child(odd) {
+    background-color: antiquewhite;
+    color: #333;
+}
+
+.results tr:nth-child(even) {
+    background-color: #E8D5BE;
+    color: #333;
+}
+
+.stolen {
+    color: red;
+    font-weight: bold;
+}
+
+.recovered {
+    color: blue;
+    font-weight: bold;
+}
+
+.active {
+    color: rgb(0, 206, 0);
+    font-weight: bold;
+}
+
+/****** form styles *******/
+form {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    display: grid;
+    grid-gap: 0.5rem;
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+  }
+
+.submit {
+    height: 40px;
+    width: 50%;
+    border-radius: 7px;
+    font-size: 20px;
+}
+
+.browse::file-selector-button {
+    height: 40px;
+    width: 50%;
+    border-radius: 7px;
+    font-size: 20px;
+    font-family: Courier New, Courier, monospace;
+}
+
+#buttonContainer {
+  display: flex;
+  justify-content: center;
+}
+
+  h2 {
+    margin: 0;
+    font-size: 20px;
+  }
+
+  p {
+    margin: 0;
+  }
+
+  .card {
+    padding: 10px;
+    width: 40rem;
+    height: 80px;
+    border-radius: 7px;
+    background-color: antiquewhite;
+    display: grid;
+  }
+
+  .button-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
   }
 </style>
