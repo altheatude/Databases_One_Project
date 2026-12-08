@@ -39,18 +39,27 @@ export default {
     <text>{{ info.Make }}</text>
     <text>{{ info.Model }}</text>
     <text v-if="Array.isArray(info.Registrations.Registration)">
-      <text>{{ info.Registrations.Registration.at(-1).Owner.FullName }}</text>
+      <p>Registrations</p>
+        <div v-for="i in info.Registrations.Registration">
+          <text>{{ i.RegistrationStart }}</text>
+          <text>{{ i.RegistrationEnd }}</text>
+          <text>{{ i.Owner.FullName }}</text>
+          <text>{{ i.Owner.Address }}</text>
+          <text>{{ i.Owner.PhoneNumber }}</text>
+          <text>{{ i.Owner.DriverLicense }}</text>
+        </div>
+      <p>
+        ​
+      </p>
     </text>
     <text v-else>
       <text>{{ info.Registrations.Registration.Owner.FullName }}</text>
+      <text>{{ info.Registrations.Registration.Owner.Address }}</text>
+      <text>{{ info.Registrations.Registration.Owner.PhoneNumber }}</text>
+      <text>{{ info.Registrations.Registration.Owner.DriverLicense }}</text>
     </text>
-<!--    {{
-      Array.isArray(info.Registrations?.Registration)
-        ? info.Registrations.Registration.at(-1)?.Owner?.FullName
-        : info.Registrations?.Registration?.Owner?.FullName
-    }}-->
+    <h2>​</h2>
   </p>
-<!--  <p>{{ // infos[3].Registrations.Registration.at(-1).Owner.FullName }}</p>-->
 </template>
 
 <style scoped>
