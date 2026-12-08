@@ -4,7 +4,7 @@ export default {
   name: "XmlUpload",
   data() {
     return {
-      infos: {}
+      infos: []
     }
   },
   methods: {
@@ -43,6 +43,29 @@ export default {
     <text>{{ info.VIN }}</text>
     <text>{{ info.Make }}</text>
     <text>{{ info.Model }}</text>
+    <text v-if="Array.isArray(info.Registrations.Registration)">
+      <p>Registrations</p>
+        <div v-for="i in info.Registrations.Registration">
+          <text>{{ i.RegistrationStart }}</text>
+          <text>{{ i.RegistrationEnd }}</text>
+          <text>{{ i.Owner.FullName }}</text>
+          <text>{{ i.Owner.Address }}</text>
+          <text>{{ i.Owner.PhoneNumber }}</text>
+          <text>{{ i.Owner.DriverLicense }}</text>
+        </div>
+      <p>
+        ​
+      </p>
+    </text>
+    <text v-else>
+      <text>{{ info.Registrations.Registration.RegistrationStart }}</text>
+      <text>{{ info.Registrations.Registration.RegistrationEnd }}</text>
+      <text>{{ info.Registrations.Registration.Owner.FullName }}</text>
+      <text>{{ info.Registrations.Registration.Owner.Address }}</text>
+      <text>{{ info.Registrations.Registration.Owner.PhoneNumber }}</text>
+      <text>{{ info.Registrations.Registration.Owner.DriverLicense }}</text>
+    </text>
+    <h2>​</h2>
   </p>
   -->
   <h3><span class="mono">{{ infos.length }} Matching Results</span></h3>
