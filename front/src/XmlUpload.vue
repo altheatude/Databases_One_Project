@@ -53,6 +53,8 @@ export default {
       </p>
     </text>
     <text v-else>
+      <text>{{ info.Registrations.Registration.RegistrationStart }}</text>
+      <text>{{ info.Registrations.Registration.RegistrationEnd }}</text>
       <text>{{ info.Registrations.Registration.Owner.FullName }}</text>
       <text>{{ info.Registrations.Registration.Owner.Address }}</text>
       <text>{{ info.Registrations.Registration.Owner.PhoneNumber }}</text>
