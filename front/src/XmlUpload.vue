@@ -21,7 +21,7 @@ export default {
       const text = await file.text();
       const parsed = parser.parse(text);
       console.log(parsed);
-      this.infos = parsed.Vehicles.Vehicle;
+      this.infos = parsed.ProvincialRegistry.Vehicle;
       console.log(typeof this.infos);
     }
   }
@@ -97,11 +97,15 @@ export default {
           <td>{{ info.VIN }}</td>
           <td>{{ info.Make }}</td>
           <td>{{ info.Model }}</td>
-          <td>{{ info.Year }}</td>
           <td>{{ info.Color }}</td>
-          <td>{{ info.RegionCode }}</td>
+          <td>{{ info.Year }}</td>
+          <td>{{ info.ProvinceID }}</td>
           <td :class="info.Status.toLowerCase()">{{ info.Status }}</td>
-          <td>{{ info.DateReported ? info.DateReported.slice(0, 10) : "" }}</td>
+          <td>{{
+              Array.isArray(info.TheftReport)
+                ? info.TheftReport[info.TheftReport.length - 1]?.DateReported?.slice(0, 10) ?? ""
+                : info.TheftReport?.DateReported?.slice(0, 10) ?? ""
+            }}</td>
         </tr>
       </template>
       <tr v-else>
@@ -112,11 +116,16 @@ export default {
         <td>{{ info.VIN }}</td>
         <td>{{ info.Make }}</td>
         <td>{{ info.Model }}</td>
-        <td>{{ info.Year }}</td>
         <td>{{ info.Color }}</td>
-        <td>{{ info.RegionCode }}</td>
+        <td>{{ info.Year }}</td>
+        <td>{{ info.ProvinceID }}</td>
         <td :class="info.Status.toLowerCase()">{{ info.Status }}</td>
-        <td>{{ info.DateReported ? info.DateReported.slice(0, 10) : "" }}</td>
+        <td>{{
+            Array.isArray(info.TheftReport)
+              ? info.TheftReport[info.TheftReport.length - 1]?.DateReported?.slice(0, 10) ?? ""
+              : info.TheftReport?.DateReported?.slice(0, 10) ?? ""
+            }}</td>
+<!--        <td>{{ info.DateReported ? info.DateReported.slice(0, 10) : "" }}</td>-->
       </tr>
     </template>
     </tbody>
