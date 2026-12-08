@@ -87,11 +87,28 @@ export default {
       </tr>
     </thead>
     <tbody>
-      <tr v-for="(info, index) in infos" :key="index">
-        <td>{{ info.FullName }}</td>
-        <td>{{ info.Address }}</td>
-        <td>{{ info.PhoneNumber }}</td>
-        <td>{{ info.DriverLicense }}</td>
+    <template v-for="(info, index) in infos" :key="index">
+      <template v-if="Array.isArray(info.Registrations?.Registration)">
+        <tr v-for="(reg, rIndex) in info.Registrations.Registration" :key="`${index}-${rIndex}`">
+          <td>{{ reg.Owner?.FullName }}</td>
+          <td>{{ reg.Owner?.Address }}</td>
+          <td>{{ reg.Owner?.PhoneNumber }}</td>
+          <td>{{ reg.Owner?.DriverLicense }}</td>
+          <td>{{ info.VIN }}</td>
+          <td>{{ info.Make }}</td>
+          <td>{{ info.Model }}</td>
+          <td>{{ info.Year }}</td>
+          <td>{{ info.Color }}</td>
+          <td>{{ info.RegionCode }}</td>
+          <td :class="info.Status.toLowerCase()">{{ info.Status }}</td>
+          <td>{{ info.DateReported ? info.DateReported.slice(0, 10) : "" }}</td>
+        </tr>
+      </template>
+      <tr v-else>
+        <td>{{ info.Registrations?.Registration?.Owner?.FullName }}</td>
+        <td>{{ info.Registrations?.Registration?.Owner?.Address }}</td>
+        <td>{{ info.Registrations?.Registration?.Owner?.PhoneNumber }}</td>
+        <td>{{ info.Registrations?.Registration?.Owner?.DriverLicense }}</td>
         <td>{{ info.VIN }}</td>
         <td>{{ info.Make }}</td>
         <td>{{ info.Model }}</td>
@@ -101,6 +118,7 @@ export default {
         <td :class="info.Status.toLowerCase()">{{ info.Status }}</td>
         <td>{{ info.DateReported ? info.DateReported.slice(0, 10) : "" }}</td>
       </tr>
+    </template>
     </tbody>
   </table>
 </template>
