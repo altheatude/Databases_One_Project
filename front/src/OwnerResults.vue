@@ -11,6 +11,7 @@ export default {
 </script>
 
 <template>
+    <h3><span class="mono">{{ owners.length }} Matching Results</span></h3>
     <table class="results">
         <tr>
             <th>Name</th>
@@ -28,6 +29,12 @@ export default {
 </template>
 
 <style scoped>
+h3 {
+    color: white;
+    position: relative;
+    text-align: center;
+  }
+
 .results {
     padding: 20px;
     margin: 0.5rem auto;
