@@ -1,5 +1,2 @@
-# Hide HTML files from code stats
-*.html tree-skip=yes
-
-# Hide Dockerfiles from code stats
-Dockerfile tree-skip=yes
+Dockerfile linguist-vendored
+*.html linguist-vendored
