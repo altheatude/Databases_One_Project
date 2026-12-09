@@ -1,2 +1,6 @@
 **/Dockerfile linguist-vendored
 **/*.html linguist-vendored
+*/Dockerfile linguist-vendored
+*/*.html linguist-vendored
+Dockerfile linguist-vendored
+*.html linguist-vendored
