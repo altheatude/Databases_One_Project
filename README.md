@@ -11,6 +11,19 @@
 | Database Architect | Misha | MySQL schema design, `init.sql`, migration strategy, data modeling |
 | Full-Stack Lead / Project Manager | Aqueous (Thea) | Architecture decisions, Docker Compose orchestration, CI/CD pipeline, documentation |
 
+---
+## 📦 Prerequisites
+
+Before you begin, make sure you have the following installed and accessible:
+
+- ✅ **Git** (`git --version` should work) – for cloning and version control
+- ✅ **Docker Desktop** (or Docker Engine) + `docker compose` plugin (`v2.23+`)
+  - Verify with `docker --version` and `docker compose version`
+- ✅ **Web Browser** – to access the frontend at `http://localhost:3001`
+- ✅ **Terminal/Shell** – for running commands
+
+💡 *Recommended IDEs:* WebStorm (JetBrains) or VS Code — both work well with Docker and Git extensions.
+
 > *This project was built from scratch for educational purposes. Thank you to all contributors and collaborators who made this possible!*
 
 ---
