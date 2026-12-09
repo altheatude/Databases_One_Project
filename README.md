@@ -7,9 +7,11 @@
 |------|-------------|-----------------|
 | Frontend Developer | Malcolm, Aqueous (Thea) | Vue.js UI, Vite config, component architecture, styling |
 | Backend Developer | Aqueous (Thea), Misha | Node.js/Express API, database integration, REST endpoints, Dockerfile setup |
-| QA Tester | Malcolm, Aqueous (Thea) | Automated testing, test cases, bug reports, quality assurance checks |
 | Database Architect | Misha | MySQL schema design, `init.sql`, migration strategy, data modeling |
 | Full-Stack Lead / Project Manager | Aqueous (Thea) | Architecture decisions, Docker Compose orchestration, CI/CD pipeline, documentation |
+| QA Tester | Malcolm, Aqueous (Thea) | Manual testing, test cases, bug reports, quality assurance checks |
+
+> *This project was built from scratch for educational purposes. Thank you to all contributors and collaborators who made this possible!*
 
 ---
 ## 📦 Prerequisites
@@ -23,8 +25,6 @@ Before you begin, make sure you have the following installed and accessible:
 - ✅ **Terminal/Shell** – for running commands
 
 💡 *Recommended IDEs:* WebStorm (JetBrains) or VS Code — both work well with Docker and Git extensions.
-
-> *This project was built from scratch for educational purposes. Thank you to all contributors and collaborators who made this possible!*
 
 ---
 ## Quick Start (5 minutes)
