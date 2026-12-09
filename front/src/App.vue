@@ -5,7 +5,8 @@
   import Footer from './Footer.vue'
   import VehicleResults from './VehicleResults.vue'
   import OwnerResults from './OwnerResults.vue'
-  import XmlUpload from "@/XmlUpload.vue";
+  import XmlUpload from "@/XmlUpload.vue"
+  import StatisticsChart from "./StatisticsChart.vue"
   export default {
     data() {
       return {
@@ -74,7 +75,8 @@
       Footer,
       Results: VehicleResults,
       OwnerResults,
-      XmlUpload
+      XmlUpload,
+      StatisticsChart
     }
   }
 </script>
@@ -83,6 +85,7 @@
   <Header @updateSelected="currentView = $event"></Header>
   <main>
     <div v-if="currentView === 'vehicle'">
+      <StatisticsChart></StatisticsChart>
       <Form :search="loadVehicles"></Form>
       <Results :vehicles="vehicles"></Results>
     </div>
