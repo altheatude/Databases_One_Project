@@ -128,6 +128,25 @@ app.get("/api/owners", (req, res) => {
     });
 });
 
+app.get("/api/statistics", (req, res) => {
+    let sql = `SELECT Vehicles.Make,Vehicles.Model,
+        COUNT(DISTINCT Vehicles.VIN) AS TotalStolen
+        FROM Vehicles
+        JOIN Theft_Reports
+        ON Vehicles.VIN=Theft_Reports.VIN
+        GROUP BY Vehicles.Make,Vehicles.Model
+        ORDER BY TotalStolen DESC
+        LIMIT 10`;
+
+    db.query(sql, (err, results) => {
+        if (err) {
+            console.error(err);
+            return res.status(500).json({ error: "Database error" });
+        }
+        res.json(results);
+    });
+});
+
 app.listen(5000, () => {
     console.log("Running on port 5000");
 });
