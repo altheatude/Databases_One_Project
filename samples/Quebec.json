@@ -1,0 +1,220 @@
+{
+  "province": "Quebec",
+  "regionCode": "QC",
+  "vehicles": [
+    {
+      "vin": "3CZRZ2H58PM716492",
+      "make": "Honda",
+      "model": "HR-V",
+      "year": 2023,
+      "color": "Black",
+      "provinceId": 2,
+      "province": "Quebec",
+      "regionCode": "QC",
+      "status": "Stolen",
+      "owner": {
+        "ownerId": 2,
+        "fullName": "Tony Stark",
+        "address": "28 Queen Street, Montreal, QC",
+        "phoneNumber": "514-329-9134",
+        "driverLicense": "NOND-QC-002"
+      },
+      "registration": {
+        "registrationStart": "2026-08-21",
+        "registrationEnd": "2027-08-20"
+      },
+      "theftReport": {
+        "dateReported": "2026-10-02",
+        "reportingAgency": "Montreal Police",
+        "incidentStatus": "Open",
+        "recoveryDate": null
+      }
+    },
+    {
+      "vin": "1FTEW1EP8LFA73196",
+      "make": "Ford",
+      "model": "F-150",
+      "year": 2020,
+      "color": "Red",
+      "provinceId": 2,
+      "province": "Quebec",
+      "regionCode": "QC",
+      "status": "Stolen",
+      "owner": {
+        "ownerId": 2,
+        "fullName": "Tony Stark",
+        "address": "28 Queen Street, Montreal, QC",
+        "phoneNumber": "514-329-9134",
+        "driverLicense": "NOND-QC-002"
+      },
+      "registration": {
+        "registrationStart": "2026-05-18",
+        "registrationEnd": "2027-05-17"
+      },
+      "theftReport": {
+        "dateReported": "2026-11-04",
+        "reportingAgency": "Montreal Police",
+        "incidentStatus": "Open",
+        "recoveryDate": null
+      }
+    },
+    {
+      "vin": "1C4PJMCB7KD810592",
+      "make": "Jeep",
+      "model": "Cherokee",
+      "year": 2019,
+      "color": "Green",
+      "provinceId": 2,
+      "province": "Quebec",
+      "regionCode": "QC",
+      "status": "Stolen",
+      "owner": {
+        "ownerId": 7,
+        "fullName": "Grace Desrosiers",
+        "address": "448 Aspen Court, Montreal, QC",
+        "phoneNumber": "514-555-0100",
+        "driverLicense": "DEMO-QC-0007"
+      },
+      "registration": {
+        "registrationStart": "2025-02-13",
+        "registrationEnd": "2027-02-12"
+      },
+      "theftReport": {
+        "dateReported": "2026-08-15",
+        "reportingAgency": "Montreal Police",
+        "incidentStatus": "Open",
+        "recoveryDate": null
+      }
+    },
+    {
+      "vin": "5YJ3E1EA1LF812323",
+      "make": "Tesla",
+      "model": "Model 3",
+      "year": 2020,
+      "color": "Black",
+      "provinceId": 2,
+      "province": "Quebec",
+      "regionCode": "QC",
+      "status": "Active",
+      "owner": {
+        "ownerId": 10,
+        "fullName": "Hannah Clarke",
+        "address": "372 Spruce Way, Quebec City, QC",
+        "phoneNumber": "418-555-0100",
+        "driverLicense": "DEMO-QC-0010"
+      },
+      "registration": {
+        "registrationStart": "2025-08-20",
+        "registrationEnd": "2027-08-19"
+      },
+      "theftReport": null
+    },
+    {
+      "vin": "1HGCV1F39KA814054",
+      "make": "Honda",
+      "model": "Accord",
+      "year": 2019,
+      "color": "Grey",
+      "provinceId": 2,
+      "province": "Quebec",
+      "regionCode": "QC",
+      "status": "Recovered",
+      "owner": {
+        "ownerId": 13,
+        "fullName": "Isaac Chen",
+        "address": "483 Maple Avenue, Montreal, QC",
+        "phoneNumber": "514-555-0101",
+        "driverLicense": "DEMO-QC-0013"
+      },
+      "registration": {
+        "registrationStart": "2025-04-16",
+        "registrationEnd": "2027-04-15"
+      },
+      "theftReport": {
+        "dateReported": "2026-07-02",
+        "reportingAgency": "Montreal Police",
+        "incidentStatus": "Recovered",
+        "recoveryDate": "2026-07-11"
+      }
+    },
+    {
+      "vin": "WAUENAF41KN815785",
+      "make": "Audi",
+      "model": "A4",
+      "year": 2019,
+      "color": "Red",
+      "provinceId": 2,
+      "province": "Quebec",
+      "regionCode": "QC",
+      "status": "Recovered",
+      "owner": {
+        "ownerId": 16,
+        "fullName": "Jade Campbell",
+        "address": "1704 Alder Drive, Quebec City, QC",
+        "phoneNumber": "418-555-0101",
+        "driverLicense": "DEMO-QC-0016"
+      },
+      "registration": {
+        "registrationStart": "2025-04-13",
+        "registrationEnd": "2027-04-12"
+      },
+      "theftReport": {
+        "dateReported": "2026-11-07",
+        "reportingAgency": "Quebec City Police",
+        "incidentStatus": "Recovered",
+        "recoveryDate": "2026-11-09"
+      }
+    },
+    {
+      "vin": "4S4WMACD7L3817516",
+      "make": "Subaru",
+      "model": "Ascent",
+      "year": 2020,
+      "color": "Red",
+      "provinceId": 2,
+      "province": "Quebec",
+      "regionCode": "QC",
+      "status": "Stolen",
+      "owner": {
+        "ownerId": 19,
+        "fullName": "Kai Brooks",
+        "address": "1687 Pine Street, Montreal, QC",
+        "phoneNumber": "514-555-0102",
+        "driverLicense": "DEMO-QC-0019"
+      },
+      "registration": {
+        "registrationStart": "2025-06-19",
+        "registrationEnd": "2027-06-18"
+      },
+      "theftReport": {
+        "dateReported": "2026-10-12",
+        "reportingAgency": "Montreal Police",
+        "incidentStatus": "Open",
+        "recoveryDate": null
+      }
+    },
+    {
+      "vin": "JM1NDAD74K0819247",
+      "make": "Mazda",
+      "model": "MX-5",
+      "year": 2019,
+      "color": "White",
+      "provinceId": 2,
+      "province": "Quebec",
+      "regionCode": "QC",
+      "status": "Active",
+      "owner": {
+        "ownerId": 22,
+        "fullName": "Leah Bennett",
+        "address": "1474 Pine Street, Quebec City, QC",
+        "phoneNumber": "418-555-0102",
+        "driverLicense": "DEMO-QC-0022"
+      },
+      "registration": {
+        "registrationStart": "2025-07-06",
+        "registrationEnd": "2027-07-05"
+      },
+      "theftReport": null
+    }
+  ]
+}
