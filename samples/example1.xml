@@ -1,0 +1,347 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ProvincialRegistry province="Ontario">
+    <Vehicle>
+        <VIN>KM8KN4AE7PU284631</VIN>
+        <Make>Hyundai</Make>
+        <Model>IONIQ 5</Model>
+        <Year>2023</Year>
+        <Color>White</Color>
+        <ProvinceID>1</ProvinceID>
+        <Status>Stolen</Status>
+        <Registrations>
+            <Registration id="1">
+                <RegistrationStart>2025-06-12</RegistrationStart>
+                <RegistrationEnd>2027-06-11</RegistrationEnd>
+                <Owner id="1">
+                    <FullName>Malcolm Trude</FullName>
+                    <Address>14 Frank Street, Kingston, ON</Address>
+                    <PhoneNumber>613-987-6767</PhoneNumber>
+                    <DriverLicense>MENT-ON-001</DriverLicense>
+                </Owner>
+            </Registration>
+        </Registrations>
+        <TheftReport id="1">
+            <DateReported>2026-02-14</DateReported>
+            <ReportStatus>Open</ReportStatus>
+        </TheftReport>
+    </Vehicle>
+    <Vehicle>
+        <VIN>3CZRZ2H58PM716492</VIN>
+        <Make>Honda</Make>
+        <Model>HR-V</Model>
+        <Year>2023</Year>
+        <Color>Black</Color>
+        <ProvinceID>2</ProvinceID>
+        <Status>Stolen</Status>
+        <Registrations>
+            <Registration id="2">
+                <RegistrationStart>2026-08-21</RegistrationStart>
+                <RegistrationEnd>2027-08-20</RegistrationEnd>
+                <Owner id="2">
+                    <FullName>Tony Stark</FullName>
+                    <Address>28 Queen Street, Montreal, QC</Address>
+                    <PhoneNumber>514-329-9134</PhoneNumber>
+                    <DriverLicense>NOND-QC-002</DriverLicense>
+                </Owner>
+            </Registration>
+        </Registrations>
+        <TheftReport id="2">
+            <DateReported>2026-09-02</DateReported>
+            <ReportStatus>Open</ReportStatus>
+        </TheftReport>
+    </Vehicle>
+    <Vehicle>
+        <VIN>JA4AJ3AU6CZ508317</VIN>
+        <Make>Mitsubishi</Make>
+        <Model>RVR</Model>
+        <Year>2012</Year>
+        <Color>Silver</Color>
+        <ProvinceID>1</ProvinceID>
+        <Status>Active</Status>
+        <Registrations>
+            <Registration id="3">
+                <RegistrationStart>2025-04-15</RegistrationStart>
+                <RegistrationEnd>2027-04-14</RegistrationEnd>
+                <Owner id="4">
+                    <FullName>Loki Odinson</FullName>
+                    <Address>42 Asgard Road, Ottawa, ON</Address>
+                    <PhoneNumber>613-555-3967</PhoneNumber>
+                    <DriverLicense>BRIN-ON-004</DriverLicense>
+                </Owner>
+            </Registration>
+        </Registrations>
+    </Vehicle>
+    <Vehicle>
+        <VIN>WBA3B3C59DF862745</VIN>
+        <Make>BMW</Make>
+        <Model>328i</Model>
+        <Year>2013</Year>
+        <Color>Grey</Color>
+        <ProvinceID>1</ProvinceID>
+        <Status>Active</Status>
+        <Registrations>
+            <Registration id="4">
+                <RegistrationStart>2024-09-10</RegistrationStart>
+                <RegistrationEnd>2026-09-09</RegistrationEnd>
+                <Owner id="4">
+                    <FullName>Loki Odinson</FullName>
+                    <Address>42 Asgard Road, Ottawa, ON</Address>
+                    <PhoneNumber>613-555-3967</PhoneNumber>
+                    <DriverLicense>BRIN-ON-004</DriverLicense>
+                </Owner>
+            </Registration>
+            <Registration id="5">
+                <RegistrationStart>2026-09-10</RegistrationStart>
+                <RegistrationEnd>2028-09-09</RegistrationEnd>
+                <Owner id="1">
+                    <FullName>Malcolm Trude</FullName>
+                    <Address>14 Frank Street, Kingston, ON</Address>
+                    <PhoneNumber>613-987-6767</PhoneNumber>
+                    <DriverLicense>MENT-ON-001</DriverLicense>
+                </Owner>
+            </Registration>
+        </Registrations>
+    </Vehicle>
+    <Vehicle>
+        <VIN>2T3R1RFV4NC395182</VIN>
+        <Make>Toyota</Make>
+        <Model>RAV4</Model>
+        <Year>2022</Year>
+        <Color>Blue</Color>
+        <ProvinceID>3</ProvinceID>
+        <Status>Stolen</Status>
+        <Registrations>
+            <Registration id="6">
+                <RegistrationStart>2026-11-03</RegistrationStart>
+                <RegistrationEnd>2027-11-02</RegistrationEnd>
+                <Owner id="3">
+                    <FullName>Harry Potter</FullName>
+                    <Address>194 Hogwarts Drive, Vancouver, BC</Address>
+                    <PhoneNumber>604-555-0103</PhoneNumber>
+                    <DriverLicense>LONS-BC-003</DriverLicense>
+                </Owner>
+            </Registration>
+        </Registrations>
+        <TheftReport id="3">
+            <DateReported>2026-11-10</DateReported>
+            <ReportStatus>Open</ReportStatus>
+        </TheftReport>
+    </Vehicle>
+    <Vehicle>
+        <VIN>1FTFW1E84NFA41920</VIN>
+        <Make>Ford</Make>
+        <Model>F-150</Model>
+        <Year>2022</Year>
+        <Color>Red</Color>
+        <ProvinceID>4</ProvinceID>
+        <Status>Active</Status>
+        <Registrations>
+            <Registration id="7">
+                <RegistrationStart>2022-05-01</RegistrationStart>
+                <RegistrationEnd>2024-04-30</RegistrationEnd>
+                <Owner id="5">
+                    <FullName>Diana Prince</FullName>
+                    <Address>88 Themyscira Way, Halifax, NS</Address>
+                    <PhoneNumber>902-555-0148</PhoneNumber>
+                    <DriverLicense>THME-NS-005</DriverLicense>
+                </Owner>
+            </Registration>
+            <Registration id="8">
+                <RegistrationStart>2024-05-01</RegistrationStart>
+                <RegistrationEnd>2026-04-30</RegistrationEnd>
+                <Owner id="2">
+                    <FullName>Tony Stark</FullName>
+                    <Address>28 Queen Street, Montreal, QC</Address>
+                    <PhoneNumber>514-329-9134</PhoneNumber>
+                    <DriverLicense>NOND-QC-002</DriverLicense>
+                </Owner>
+            </Registration>
+            <Registration id="9">
+                <RegistrationStart>2026-05-01</RegistrationStart>
+                <RegistrationEnd>2028-04-30</RegistrationEnd>
+                <Owner id="6">
+                    <FullName>Bruce Wayne</FullName>
+                    <Address>1007 Mountain Drive, Toronto, ON</Address>
+                    <PhoneNumber>416-555-0192</PhoneNumber>
+                    <DriverLicense>WAYN-ON-006</DriverLicense>
+                </Owner>
+            </Registration>
+        </Registrations>
+    </Vehicle>
+    <Vehicle>
+        <VIN>5YJ3E1EA7PF512894</VIN>
+        <Make>Tesla</Make>
+        <Model>Model 3</Model>
+        <Year>2023</Year>
+        <Color>White</Color>
+        <ProvinceID>1</ProvinceID>
+        <Status>Recovered</Status>
+        <Registrations>
+            <Registration id="10">
+                <RegistrationStart>2023-07-19</RegistrationStart>
+                <RegistrationEnd>2025-07-18</RegistrationEnd>
+                <Owner id="7">
+                    <FullName>Clark Kent</FullName>
+                    <Address>344 Clinton Street, Ottawa, ON</Address>
+                    <PhoneNumber>613-555-0177</PhoneNumber>
+                    <DriverLicense>KENT-ON-007</DriverLicense>
+                </Owner>
+            </Registration>
+            <Registration id="11">
+                <RegistrationStart>2025-07-19</RegistrationStart>
+                <RegistrationEnd>2027-07-18</RegistrationEnd>
+                <Owner id="3">
+                    <FullName>Harry Potter</FullName>
+                    <Address>194 Hogwarts Drive, Vancouver, BC</Address>
+                    <PhoneNumber>604-555-0103</PhoneNumber>
+                    <DriverLicense>LONS-BC-003</DriverLicense>
+                </Owner>
+            </Registration>
+        </Registrations>
+        <TheftReport id="4">
+            <DateReported>2024-03-18</DateReported>
+            <ReportStatus>Recovered</ReportStatus>
+        </TheftReport>
+        <TheftReport id="5">
+            <DateReported>2025-12-01</DateReported>
+            <ReportStatus>Recovered</ReportStatus>
+        </TheftReport>
+    </Vehicle>
+    <Vehicle>
+        <VIN>JM1BPAAM8N1408721</VIN>
+        <Make>Mazda</Make>
+        <Model>Mazda3</Model>
+        <Year>2022</Year>
+        <Color>Blue</Color>
+        <ProvinceID>2</ProvinceID>
+        <Status>Active</Status>
+        <Registrations>
+            <Registration id="12">
+                <RegistrationStart>2024-02-14</RegistrationStart>
+                <RegistrationEnd>2026-02-13</RegistrationEnd>
+                <Owner id="8">
+                    <FullName>Natasha Romanoff</FullName>
+                    <Address>510 Saint-Laurent Blvd, Montreal, QC</Address>
+                    <PhoneNumber>514-555-0161</PhoneNumber>
+                    <DriverLicense>ROMA-QC-008</DriverLicense>
+                </Owner>
+            </Registration>
+        </Registrations>
+    </Vehicle>
+    <Vehicle>
+        <VIN>1G1ZD5ST4LF073915</VIN>
+        <Make>Chevrolet</Make>
+        <Model>Malibu</Model>
+        <Year>2020</Year>
+        <Color>Black</Color>
+        <ProvinceID>4</ProvinceID>
+        <Status>Stolen</Status>
+        <Registrations>
+            <Registration id="13">
+                <RegistrationStart>2021-10-05</RegistrationStart>
+                <RegistrationEnd>2023-10-04</RegistrationEnd>
+                <Owner id="5">
+                    <FullName>Diana Prince</FullName>
+                    <Address>88 Themyscira Way, Halifax, NS</Address>
+                    <PhoneNumber>902-555-0148</PhoneNumber>
+                    <DriverLicense>THME-NS-005</DriverLicense>
+                </Owner>
+            </Registration>
+            <Registration id="14">
+                <RegistrationStart>2023-10-05</RegistrationStart>
+                <RegistrationEnd>2025-10-04</RegistrationEnd>
+                <Owner id="8">
+                    <FullName>Natasha Romanoff</FullName>
+                    <Address>510 Saint-Laurent Blvd, Montreal, QC</Address>
+                    <PhoneNumber>514-555-0161</PhoneNumber>
+                    <DriverLicense>ROMA-QC-008</DriverLicense>
+                </Owner>
+            </Registration>
+        </Registrations>
+        <TheftReport id="6">
+            <DateReported>2026-10-22</DateReported>
+            <ReportStatus>Open</ReportStatus>
+        </TheftReport>
+    </Vehicle>
+    <Vehicle>
+        <VIN>KNDJ23AU4N7821904</VIN>
+        <Make>Kia</Make>
+        <Model>Soul</Model>
+        <Year>2022</Year>
+        <Color>Grey</Color>
+        <ProvinceID>3</ProvinceID>
+        <Status>Active</Status>
+        <Registrations>
+            <Registration id="15">
+                <RegistrationStart>2025-01-10</RegistrationStart>
+                <RegistrationEnd>2027-01-09</RegistrationEnd>
+                <Owner id="6">
+                    <FullName>Bruce Wayne</FullName>
+                    <Address>1007 Mountain Drive, Toronto, ON</Address>
+                    <PhoneNumber>416-555-0192</PhoneNumber>
+                    <DriverLicense>WAYN-ON-006</DriverLicense>
+                </Owner>
+            </Registration>
+        </Registrations>
+    </Vehicle>
+    <Vehicle>
+        <VIN>1HGCM82633A004352</VIN>
+        <Make>Honda</Make>
+        <Model>Accord</Model>
+        <Year>2021</Year>
+        <Color>Silver</Color>
+        <ProvinceID>1</ProvinceID>
+        <Status>Stolen</Status>
+        <Registrations>
+            <Registration id="16">
+                <RegistrationStart>2024-03-01</RegistrationStart>
+                <RegistrationEnd>2026-02-28</RegistrationEnd>
+                <Owner id="7">
+                    <FullName>Clark Kent</FullName>
+                    <Address>344 Clinton Street, Ottawa, ON</Address>
+                    <PhoneNumber>613-555-0177</PhoneNumber>
+                    <DriverLicense>KENT-ON-007</DriverLicense>
+                </Owner>
+            </Registration>
+        </Registrations>
+        <TheftReport id="7">
+            <DateReported>2026-04-12</DateReported>
+            <ReportStatus>Open</ReportStatus>
+        </TheftReport>
+    </Vehicle>
+    <Vehicle>
+        <VIN>5NPE34AF6FH019823</VIN>
+        <Make>Hyundai</Make>
+        <Model>Sonata</Model>
+        <Year>2022</Year>
+        <Color>White</Color>
+        <ProvinceID>2</ProvinceID>
+        <Status>Stolen</Status>
+        <Registrations>
+            <Registration id="17">
+                <RegistrationStart>2023-08-15</RegistrationStart>
+                <RegistrationEnd>2025-08-14</RegistrationEnd>
+                <Owner id="8">
+                    <FullName>Natasha Romanoff</FullName>
+                    <Address>510 Saint-Laurent Blvd, Montreal, QC</Address>
+                    <PhoneNumber>514-555-0161</PhoneNumber>
+                    <DriverLicense>ROMA-QC-008</DriverLicense>
+                </Owner>
+            </Registration>
+            <Registration id="18">
+                <RegistrationStart>2025-08-15</RegistrationStart>
+                <RegistrationEnd>2027-08-14</RegistrationEnd>
+                <Owner id="5">
+                    <FullName>Diana Prince</FullName>
+                    <Address>88 Themyscira Way, Halifax, NS</Address>
+                    <PhoneNumber>902-555-0148</PhoneNumber>
+                    <DriverLicense>THME-NS-005</DriverLicense>
+                </Owner>
+            </Registration>
+        </Registrations>
+        <TheftReport id="8">
+            <DateReported>2026-07-04</DateReported>
+            <ReportStatus>Open</ReportStatus>
+        </TheftReport>
+    </Vehicle>
+</ProvincialRegistry>

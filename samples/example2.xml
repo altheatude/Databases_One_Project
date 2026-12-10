@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ProvincialRegistry province="Ontario">
+    <Vehicle>
+        <VIN>1FA6P8TH9R5104827</VIN>
+        <Make>Ford</Make>
+        <Model>Mustang Mach-E</Model>
+        <Year>2024</Year>
+        <Color>Charcoal</Color>
+        <ProvinceID>1</ProvinceID>
+        <Status>Active</Status>
+        <Registrations>
+            <Registration id="101">
+                <RegistrationStart>2024-03-11</RegistrationStart>
+                <RegistrationEnd>2026-03-10</RegistrationEnd>
+                <Owner id="201">
+                    <FullName>Hannah Kowalski</FullName>
+                    <Address>412 Princess Street, Kingston, ON</Address>
+                    <PhoneNumber>613-555-0141</PhoneNumber>
+                    <DriverLicense>KOWA-ON-101</DriverLicense>
+                </Owner>
+            </Registration>
+            <Registration id="102">
+                <RegistrationStart>2026-03-11</RegistrationStart>
+                <RegistrationEnd>2028-03-10</RegistrationEnd>
+                <Owner id="202">
+                    <FullName>Devon Patel</FullName>
+                    <Address>89 Elgin Street, Ottawa, ON</Address>
+                    <PhoneNumber>613-555-0188</PhoneNumber>
+                    <DriverLicense>PATE-ON-102</DriverLicense>
+                </Owner>
+            </Registration>
+        </Registrations>
+    </Vehicle>
+    <Vehicle>
+        <VIN>2HKRW2H58NH629104</VIN>
+        <Make>Honda</Make>
+        <Model>CR-V Hybrid</Model>
+        <Year>2022</Year>
+        <Color>Forest Green</Color>
+        <ProvinceID>1</ProvinceID>
+        <Status>Stolen</Status>
+        <Registrations>
+            <Registration id="103">
+                <RegistrationStart>2023-09-01</RegistrationStart>
+                <RegistrationEnd>2025-08-31</RegistrationEnd>
+                <Owner id="203">
+                    <FullName>Camille Bouchard</FullName>
+                    <Address>1550 Rue Sainte-Catherine, Montreal, QC</Address>
+                    <PhoneNumber>514-555-0123</PhoneNumber>
+                    <DriverLicense>BOUC-QC-103</DriverLicense>
+                </Owner>
+            </Registration>
+        </Registrations>
+        <TheftReport id="301">
+            <DateReported>2026-07-19</DateReported>
+            <ReportStatus>Open</ReportStatus>
+        </TheftReport>
+    </Vehicle>
+    <Vehicle>
+        <VIN>3GNAXUEV5PL194820</VIN>
+        <Make>Chevrolet</Make>
+        <Model>Equinox</Model>
+        <Year>2023</Year>
+        <Color>Pearl White</Color>
+        <ProvinceID>2</ProvinceID>
+        <Status>Active</Status>
+        <Registrations>
+            <Registration id="104">
+                <RegistrationStart>2024-01-20</RegistrationStart>
+                <RegistrationEnd>2026-01-19</RegistrationEnd>
+                <Owner id="204">
+                    <FullName>Tariq Al-Mansoor</FullName>
+                    <Address>730 Robson Street, Vancouver, BC</Address>
+                    <PhoneNumber>604-555-0165</PhoneNumber>
+                    <DriverLicense>ALMA-BC-104</DriverLicense>
+                </Owner>
+            </Registration>
+        </Registrations>
+    </Vehicle>
+    <Vehicle>
+        <VIN>5UX43EU05R9841203</VIN>
+        <Make>BMW</Make>
+        <Model>X5</Model>
+        <Year>2024</Year>
+        <Color>Midnight Blue</Color>
+        <ProvinceID>1</ProvinceID>
+        <Status>Stolen</Status>
+        <Registrations>
+            <Registration id="105">
+                <RegistrationStart>2024-06-15</RegistrationStart>
+                <RegistrationEnd>2026-06-14</RegistrationEnd>
+                <Owner id="205">
+                    <FullName>Rory MacLeod</FullName>
+                    <Address>190 Barrington Street, Halifax, NS</Address>
+                    <PhoneNumber>902-555-0197</PhoneNumber>
+                    <DriverLicense>MACL-NS-105</DriverLicense>
+                </Owner>
+            </Registration>
+            <Registration id="106">
+                <RegistrationStart>2026-06-15</RegistrationStart>
+                <RegistrationEnd>2028-06-14</RegistrationEnd>
+                <Owner id="201">
+                    <FullName>Hannah Kowalski</FullName>
+                    <Address>412 Princess Street, Kingston, ON</Address>
+                    <PhoneNumber>613-555-0141</PhoneNumber>
+                    <DriverLicense>KOWA-ON-101</DriverLicense>
+                </Owner>
+            </Registration>
+        </Registrations>
+        <TheftReport id="302">
+            <DateReported>2026-10-08</DateReported>
+            <ReportStatus>Open</ReportStatus>
+        </TheftReport>
+    </Vehicle>
+    <Vehicle>
+        <VIN>7SAYGDEF4NF381925</VIN>
+        <Make>Tesla</Make>
+        <Model>Model Y</Model>
+        <Year>2022</Year>
+        <Color>Slate Grey</Color>
+        <ProvinceID>3</ProvinceID>
+        <Status>Recovered</Status>
+        <Registrations>
+            <Registration id="107">
+                <RegistrationStart>2022-11-04</RegistrationStart>
+                <RegistrationEnd>2024-11-03</RegistrationEnd>
+                <Owner id="206">
+                    <FullName>Mei-Ling Zhou</FullName>
+                    <Address>285 Yonge Street, Toronto, ON</Address>
+                    <PhoneNumber>416-555-0132</PhoneNumber>
+                    <DriverLicense>ZHOU-ON-106</DriverLicense>
+                </Owner>
+            </Registration>
+            <Registration id="108">
+                <RegistrationStart>2024-11-04</RegistrationStart>
+                <RegistrationEnd>2026-11-03</RegistrationEnd>
+                <Owner id="207">
+                    <FullName>Samuel Okafor</FullName>
+                    <Address>64 Albert Street, Winnipeg, MB</Address>
+                    <PhoneNumber>204-555-0154</PhoneNumber>
+                    <DriverLicense>OKAF-MB-107</DriverLicense>
+                </Owner>
+            </Registration>
+        </Registrations>
+        <TheftReport id="303">
+            <DateReported>2024-04-02</DateReported>
+            <ReportStatus>Recovered</ReportStatus>
+        </TheftReport>
+    </Vehicle>
+    <Vehicle>
+        <VIN>4T3B6RFV9PU108472</VIN>
+        <Make>Toyota</Make>
+        <Model>Highlander</Model>
+        <Year>2023</Year>
+        <Color>Burgundy</Color>
+        <ProvinceID>1</ProvinceID>
+        <Status>Active</Status>
+        <Registrations>
+            <Registration id="109">
+                <RegistrationStart>2023-08-12</RegistrationStart>
+                <RegistrationEnd>2025-08-11</RegistrationEnd>
+                <Owner id="208">
+                    <FullName>Genevieve Pelletier</FullName>
+                    <Address>920 Rue Saint-Jean, Quebec City, QC</Address>
+                    <PhoneNumber>418-555-0176</PhoneNumber>
+                    <DriverLicense>PELL-QC-108</DriverLicense>
+                </Owner>
+            </Registration>
+            <Registration id="110">
+                <RegistrationStart>2025-08-12</RegistrationStart>
+                <RegistrationEnd>2027-08-11</RegistrationEnd>
+                <Owner id="209">
+                    <FullName>Gareth Gallagher</FullName>
+                    <Address>55 Water Street, St. John's, NL</Address>
+                    <PhoneNumber>709-555-0119</PhoneNumber>
+                    <DriverLicense>GALL-NL-109</DriverLicense>
+                </Owner>
+            </Registration>
+            <Registration id="111">
+                <RegistrationStart>2026-02-01</RegistrationStart>
+                <RegistrationEnd>2028-01-31</RegistrationEnd>
+                <Owner id="204">
+                    <FullName>Tariq Al-Mansoor</FullName>
+                    <Address>730 Robson Street, Vancouver, BC</Address>
+                    <PhoneNumber>604-555-0165</PhoneNumber>
+                    <DriverLicense>ALMA-BC-104</DriverLicense>
+                </Owner>
+            </Registration>
+        </Registrations>
+    </Vehicle>
+    <Vehicle>
+        <VIN>KN8C64LA8R5291038</VIN>
+        <Make>Hyundai</Make>
+        <Model>Kona Electric</Model>
+        <Year>2024</Year>
+        <Color>Teal</Color>
+        <ProvinceID>2</ProvinceID>
+        <Status>Stolen</Status>
+        <Registrations>
+            <Registration id="112">
+                <RegistrationStart>2025-01-18</RegistrationStart>
+                <RegistrationEnd>2027-01-17</RegistrationEnd>
+                <Owner id="210">
+                    <FullName>Naomi Tremblay</FullName>
+                    <Address>318 Bank Street, Ottawa, ON</Address>
+                    <PhoneNumber>613-555-0183</PhoneNumber>
+                    <DriverLicense>TREM-ON-110</DriverLicense>
+                </Owner>
+            </Registration>
+        </Registrations>
+        <TheftReport id="304">
+            <DateReported>2026-08-27</DateReported>
+            <ReportStatus>Open</ReportStatus>
+        </TheftReport>
+    </Vehicle>
+    <Vehicle>
+        <VIN>1C6SRFRT8PN583912</VIN>
+        <Make>Ram</Make>
+        <Model>1500</Model>
+        <Year>2023</Year>
+        <Color>Sandstone</Color>
+        <ProvinceID>4</ProvinceID>
+        <Status>Stolen</Status>
+        <Registrations>
+            <Registration id="113">
+                <RegistrationStart>2023-10-09</RegistrationStart>
+                <RegistrationEnd>2025-10-08</RegistrationEnd>
+                <Owner id="211">
+                    <FullName>Caleb Deschamps</FullName>
+                    <Address>144 Stephen Avenue, Calgary, AB</Address>
+                    <PhoneNumber>403-555-0147</PhoneNumber>
+                    <DriverLicense>DESC-AB-111</DriverLicense>
+                </Owner>
+            </Registration>
+            <Registration id="114">
+                <RegistrationStart>2025-10-09</RegistrationStart>
+                <RegistrationEnd>2027-10-08</RegistrationEnd>
+                <Owner id="205">
+                    <FullName>Rory MacLeod</FullName>
+                    <Address>190 Barrington Street, Halifax, NS</Address>
+                    <PhoneNumber>902-555-0197</PhoneNumber>
+                    <DriverLicense>MACL-NS-105</DriverLicense>
+                </Owner>
+            </Registration>
+        </Registrations>
+        <TheftReport id="305">
+            <DateReported>2026-11-05</DateReported>
+            <ReportStatus>Open</ReportStatus>
+        </TheftReport>
+    </Vehicle>
+    <Vehicle>
+        <VIN>JM3KFBBL5P1720496</VIN>
+        <Make>Mazda</Make>
+        <Model>CX-5</Model>
+        <Year>2023</Year>
+        <Color>Deep Crystal Blue</Color>
+        <ProvinceID>1</ProvinceID>
+        <Status>Active</Status>
+        <Registrations>
+            <Registration id="115">
+                <RegistrationStart>2024-05-22</RegistrationStart>
+                <RegistrationEnd>2026-05-21</RegistrationEnd>
+                <Owner id="212">
+                    <FullName>Priya Subramanian</FullName>
+                    <Address>602 Queen Street West, Toronto, ON</Address>
+                    <PhoneNumber>416-555-0169</PhoneNumber>
+                    <DriverLicense>SUBR-ON-112</DriverLicense>
+                </Owner>
+            </Registration>
+        </Registrations>
+    </Vehicle>
+    <Vehicle>
+        <VIN>KNDJP3A57N7840219</VIN>
+        <Make>Kia</Make>
+        <Model>Niro</Model>
+        <Year>2022</Year>
+        <Color>Steel Grey</Color>
+        <ProvinceID>3</ProvinceID>
+        <Status>Stolen</Status>
+        <Registrations>
+            <Registration id="116">
+                <RegistrationStart>2023-07-14</RegistrationStart>
+                <RegistrationEnd>2025-07-13</RegistrationEnd>
+                <Owner id="202">
+                    <FullName>Devon Patel</FullName>
+                    <Address>89 Elgin Street, Ottawa, ON</Address>
+                    <PhoneNumber>613-555-0188</PhoneNumber>
+                    <DriverLicense>PATE-ON-102</DriverLicense>
+                </Owner>
+            </Registration>
+            <Registration id="117">
+                <RegistrationStart>2025-07-14</RegistrationStart>
+                <RegistrationEnd>2027-07-13</RegistrationEnd>
+                <Owner id="210">
+                    <FullName>Naomi Tremblay</FullName>
+                    <Address>318 Bank Street, Ottawa, ON</Address>
+                    <PhoneNumber>613-555-0183</PhoneNumber>
+                    <DriverLicense>TREM-ON-110</DriverLicense>
+                </Owner>
+            </Registration>
+        </Registrations>
+        <TheftReport id="306">
+            <DateReported>2026-09-14</DateReported>
+            <ReportStatus>Open</ReportStatus>
+        </TheftReport>
+    </Vehicle>
+</ProvincialRegistry>

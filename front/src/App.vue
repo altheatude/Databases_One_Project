@@ -66,6 +66,10 @@
         } catch (err) {
           console.error("Failed to load owners:", err);
         }
+      },
+      sort() {
+        this.vehicles.sort((a, b) => a.Make.localeCompare(b.Make));
+        console.log(this.vehicles);
       }
     },
     components: {
@@ -87,6 +91,7 @@
     <div v-if="currentView === 'vehicle'">
       <div class="content-container">
         <Form :search="loadVehicles"></Form>
+        <button @click="sort"><span class="mono">Sort</span></button>
         <StatisticsChart></StatisticsChart>
       </div>
       <Results :vehicles="vehicles"></Results>

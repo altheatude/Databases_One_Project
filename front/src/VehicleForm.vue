@@ -2,7 +2,10 @@
 export default {
   name: "Form",
   props: {
-    search: Function,
+    search: {
+      type: Function,
+      required: true
+    }
   },
   data() {
     return {
@@ -82,7 +85,6 @@ export default {
     </div>
     <div class="button-container">
       <button><span class="mono">Load Vehicles</span></button>
-      <button><span class="mono">Sort</span></button>
     </div>
   </form>
 </template>
