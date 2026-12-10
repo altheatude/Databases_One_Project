@@ -5,6 +5,10 @@ export default {
     search: {
       type: Function,
       required: true
+    },
+    sort: {
+      type: Function,
+      required: true
     }
   },
   data() {
@@ -87,6 +91,7 @@ export default {
       <button><span class="mono">Load Vehicles</span></button>
     </div>
   </form>
+  <button @click="sort"><span class="mono">Sort</span></button>
 </template>
 
 <style scoped>

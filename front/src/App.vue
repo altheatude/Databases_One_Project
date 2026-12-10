@@ -90,8 +90,7 @@
   <main>
     <div v-if="currentView === 'vehicle'">
       <div class="content-container">
-        <Form :search="loadVehicles"></Form>
-        <button @click="sort"><span class="mono">Sort</span></button>
+        <Form :search="loadVehicles" :sort="sort"></Form>
         <StatisticsChart></StatisticsChart>
       </div>
       <Results :vehicles="vehicles"></Results>
