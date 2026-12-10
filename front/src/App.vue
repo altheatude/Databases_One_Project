@@ -85,8 +85,10 @@
   <Header @updateSelected="currentView = $event"></Header>
   <main>
     <div v-if="currentView === 'vehicle'">
-      <StatisticsChart></StatisticsChart>
-      <Form :search="loadVehicles"></Form>
+      <div class="content-container">
+        <Form :search="loadVehicles"></Form>
+        <StatisticsChart></StatisticsChart>
+      </div>
       <Results :vehicles="vehicles"></Results>
     </div>
     <div v-if="currentView === 'owner'">
@@ -215,6 +217,12 @@ main {
     overflow-y: auto;
     padding-bottom: 40px;
     box-sizing: border-box;
+}
+
+.content-container {
+    position: relative;
+    width: 40rem;
+    margin: 0.5rem auto;
 }
 
 .mono {

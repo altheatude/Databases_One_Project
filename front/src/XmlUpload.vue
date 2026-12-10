@@ -256,4 +256,9 @@ form {
     justify-content: space-between;
     gap: 30px;
   }
+
+  .results tr:hover {
+    background-color: #abcbe6;
+    transition-duration: 500ms;
+}
 </style>
