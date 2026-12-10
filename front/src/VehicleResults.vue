@@ -108,4 +108,9 @@ export default {
     color: rgb(0, 206, 0);
     font-weight: bold;
 }
+
+.results tr:hover {
+    background-color: #abcbe6;
+    transition-duration: 500ms;
+}
 </style>

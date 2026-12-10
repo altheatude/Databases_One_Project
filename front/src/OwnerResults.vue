@@ -71,4 +71,9 @@ h3 {
     background-color: #E8D5BE;
     color: #333;
 }
+
+.results tr:hover {
+    background-color: #abcbe6;
+    transition-duration: 500ms;
+}
 </style>
